@@ -178,7 +178,7 @@
    "url": "https://www.linkedin.com/jobs/view/4487466316"
   },
   "3m:53434bb1dfbc": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "3M",
    "first_seen": "2026-10-01",
    "location": "St Paul, MN",
@@ -250,7 +250,7 @@
    "url": "https://www.linkedin.com/jobs/view/4489133416"
   },
   "4m-research-inc:70bc8502f162": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
    "company": "4M Research, Inc.",
    "first_seen": "2026-09-24",
    "location": "Huntsville, AL",
@@ -309,7 +309,8 @@
    "url": "https://www.linkedin.com/jobs/view/4475998471"
   },
   "66degrees:37ce1cb3d9c2": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "66degrees",
    "first_seen": "2026-10-09",
    "location": "Chicago, IL, USA",
@@ -2227,7 +2228,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471898613"
   },
   "accenture-federal-services:0027098de089": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
    "company": "Accenture Federal Services",
    "first_seen": "2026-09-28",
    "location": "San Diego, CA",
@@ -2255,7 +2256,8 @@
    "url": "https://www.linkedin.com/jobs/view/4477885146"
   },
   "accenture-federal-services:0f47141e6cf5": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Accenture Federal Services",
    "first_seen": "2026-10-09",
    "location": "Washington, DC",
@@ -2354,7 +2356,7 @@
    "url": "https://www.linkedin.com/jobs/view/4314655869"
   },
   "accenture-federal-services:3b0f6be9864d": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Accenture Federal Services",
    "first_seen": "2026-10-05",
    "location": "Tampa, FL",
@@ -2438,7 +2440,7 @@
    "url": "https://www.linkedin.com/jobs/view/4485634304"
   },
   "accenture-federal-services:4e0a869c0869": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Accenture Federal Services",
    "first_seen": "2026-10-02",
    "location": "Annapolis Junction, MD",
@@ -3490,7 +3492,8 @@
    "url": "https://www.linkedin.com/jobs/view/4488989693"
   },
   "activision-blizzard:a6793cce9457": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Activision Blizzard",
    "first_seen": "2026-10-01",
    "location": "Los Angeles, CA",
@@ -3504,7 +3507,8 @@
    "url": "https://www.linkedin.com/jobs/view/4463408951"
   },
   "activision:19908e2f87ff": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Activision",
    "first_seen": "2026-10-02",
    "location": "Los Angeles, CA",
@@ -3747,7 +3751,7 @@
    "url": "https://www.linkedin.com/jobs/view/4481251856"
   },
   "acv-auctions:e6412a312908": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "ACV Auctions",
    "first_seen": "2026-10-03",
    "location": "Buffalo, NY",
@@ -3856,7 +3860,7 @@
   "addepar:ae9ec153b8ee": {
    "checked_at": "2026-12-06",
    "company": "Addepar",
-   "employer_checked": "2026-12-03",
+   "employer_checked": "2026-12-10",
    "first_seen": "2026-11-10",
    "location": "New York City Metropolitan Area",
    "posted_at": "2026-11-10",
@@ -5249,7 +5253,8 @@
    "url": "https://www.linkedin.com/jobs/view/4477832839"
   },
   "advanced-space:768d49dee412": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Advanced Space",
    "first_seen": "2026-10-05",
    "location": "Westminster, CO",
@@ -6349,7 +6354,8 @@
   "affirm:449d70cd0068": {
    "applied_on": "2026-10-21",
    "applied_via": "autoapply",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Affirm",
    "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8003016003",
    "first_seen": "2026-10-09",
@@ -7651,7 +7657,8 @@
   "affirm:db782445b787": {
    "applied_on": "2026-10-23",
    "applied_via": "autoapply",
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Affirm",
    "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8003020003",
    "first_seen": "2026-10-01",
@@ -7775,7 +7782,7 @@
   "affirm:f1d91de53326": {
    "applied_on": "2026-10-21",
    "applied_via": "autoapply",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Affirm",
    "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8010617003",
    "first_seen": "2026-10-07",
@@ -7858,7 +7865,8 @@
    "url": "https://www.linkedin.com/jobs/view/4470029106"
   },
   "afl:7c48bbb17262": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "AFL",
    "first_seen": "2026-10-06",
    "location": "Duncan, SC",
@@ -7970,7 +7978,7 @@
    "url": "https://jobs.lever.co/agile-defense/0d603eca-2337-4122-8e53-07b22a4077f8/apply"
   },
   "agile-defense:6dab7a5740ab": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Agile Defense",
    "first_seen": "2026-10-01",
    "location": "Arlington, VA",
@@ -8990,7 +8998,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471359239"
   },
   "air:1db014f5b457": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Air",
    "first_seen": "2026-10-09",
    "location": "Pittsburgh, PA",
@@ -10699,7 +10707,7 @@
    "url": "https://uscareeropenings-alliancelaundry.icims.com/jobs/13348/job?mobile=true&needsRedirect=false"
   },
   "alliancebernstein:28a5e8c78571": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "AllianceBernstein",
    "first_seen": "2026-10-09",
    "location": "Nashville, TN",
@@ -11349,7 +11357,8 @@
    "url": "https://www.linkedin.com/jobs/view/4477721885"
   },
   "amazon-science:5a59268810d4": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Amazon Science",
    "first_seen": "2026-10-09",
    "location": "Seattle, WA",
@@ -11689,7 +11698,8 @@
    "url": "https://www.linkedin.com/jobs/view/4455792969"
   },
   "amazon-web-services-aws:385d7e4dd16a": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Amazon Web Services (AWS)",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-04",
@@ -11764,7 +11774,7 @@
    "url": "https://www.linkedin.com/jobs/view/4463136858"
   },
   "amazon-web-services-aws:4b83d2f5edf9": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Amazon Web Services (AWS)",
    "first_seen": "2026-10-01",
    "location": "Seattle, WA",
@@ -12048,7 +12058,7 @@
   "amazon-web-services-aws:69255d928c10": {
    "checked_at": "2026-12-05",
    "company": "Amazon Web Services (AWS)",
-   "employer_checked": "2026-12-03",
+   "employer_checked": "2026-12-10",
    "first_seen": "2026-11-11",
    "location": "Seattle, WA, USA",
    "posted_at": "2026-11-11",
@@ -12292,7 +12302,7 @@
   "amazon-web-services-aws:89eff5a1a7b0": {
    "checked_at": "2026-12-06",
    "company": "Amazon Web Services (AWS)",
-   "employer_checked": "2026-12-03",
+   "employer_checked": "2026-12-10",
    "first_seen": "2026-11-17",
    "location": "New Albany, OH, USA",
    "posted_at": "2026-11-17",
@@ -12446,7 +12456,7 @@
    "url": "https://www.linkedin.com/jobs/view/4487056647"
   },
   "amazon-web-services-aws:ab6279f6e5da": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Amazon Web Services (AWS)",
    "first_seen": "2026-10-02",
    "location": "Denver, CO",
@@ -12492,7 +12502,8 @@
    "url": "https://www.linkedin.com/jobs/view/4491727392"
   },
   "amazon-web-services-aws:aca42c9bce4d": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Amazon Web Services (AWS)",
    "first_seen": "2026-10-01",
    "location": "Seattle, WA",
@@ -12643,7 +12654,8 @@
    "url": "https://www.linkedin.com/jobs/view/4473978879"
   },
   "amazon-web-services-aws:c6d1b88c423d": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Amazon Web Services (AWS)",
    "first_seen": "2026-10-01",
    "location": "Seattle, WA",
@@ -12751,7 +12763,7 @@
    "url": "https://www.linkedin.com/jobs/view/4476399883"
   },
   "amazon-web-services-aws:e24fdcfa65fa": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Amazon Web Services (AWS)",
    "first_seen": "2026-10-01",
    "location": "Seattle, WA",
@@ -12870,7 +12882,7 @@
    "url": "https://www.linkedin.com/jobs/view/4455900139"
   },
   "amazon-web-services-aws:fba1debb5956": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Amazon Web Services (AWS)",
    "employer_checked": "2026-11-01",
    "employer_url": "https://www.amazon.jobs/en/jobs/10568809/security-engineer-ii-aws-vulnerability-managment",
@@ -12902,7 +12914,7 @@
    "url": "https://www.linkedin.com/jobs/view/4455915927"
   },
   "amazon-web-services-aws:fe75d8508c82": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Amazon Web Services (AWS)",
    "first_seen": "2026-10-01",
    "location": "East Palo Alto, CA",
@@ -12918,7 +12930,7 @@
   "amazon-web-services-aws:fe9590d5daec": {
    "checked_at": "2026-12-06",
    "company": "Amazon Web Services (AWS)",
-   "employer_checked": "2026-12-03",
+   "employer_checked": "2026-12-10",
    "first_seen": "2026-11-17",
    "location": "New Albany, OH, USA",
    "posted_at": "2026-11-17",
@@ -13190,7 +13202,7 @@
    "yoe": 1
   },
   "amazon:03121fb81f1e": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Amazon",
    "first_seen": "2026-10-01",
    "location": "Bellevue, WA",
@@ -13704,7 +13716,7 @@
    "yoe": 1
   },
   "amazon:08e599ae688a": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Amazon",
    "first_seen": "2026-10-01",
    "location": "Hudson, MA",
@@ -16797,7 +16809,7 @@
    "yoe": 1
   },
   "amazon:34e6e5a8ebbb": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Amazon",
    "first_seen": "2026-10-01",
    "location": "Sunnyvale, CA",
@@ -17335,7 +17347,8 @@
    "yoe": 1
   },
   "amazon:3e154aaa8036": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Amazon",
    "first_seen": "2026-10-01",
    "location": "Seattle, WA",
@@ -17605,7 +17618,7 @@
    "yoe": 2
   },
   "amazon:43240445abcc": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Amazon",
    "employer_url": "https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa",
    "first_seen": "2026-10-10",
@@ -18358,7 +18371,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10586548/jr-software-development-engineer-detroit-mi-jr-developer-program"
   },
   "amazon:4fd5641f30c1": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Amazon",
    "employer_url": "https://www.amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027",
    "first_seen": "2026-10-04",
@@ -18895,7 +18908,7 @@
    "yoe": 1
   },
   "amazon:54e3cf91ba19": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Amazon",
    "first_seen": "2026-09-30",
    "location": "Seattle, WA",
@@ -20502,7 +20515,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10573570/embedded-firmware-co-op-amazon-robotics-spring-2027"
   },
   "amazon:6bcdb9b77e91": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Amazon",
    "employer_url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
    "first_seen": "2026-10-02",
@@ -22627,7 +22640,7 @@
    "yoe": 1
   },
   "amazon:8a23a37d7f64": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Amazon",
    "first_seen": "2026-10-01",
    "location": "Hawthorne, CA",
@@ -23120,7 +23133,7 @@
    "url": "https://www.linkedin.com/jobs/view/4464912711"
   },
   "amazon:8fd1dd3cc0d6": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Amazon",
    "first_seen": "2026-10-01",
    "location": "Redmond, WA",
@@ -23165,7 +23178,7 @@
    "yoe": 1
   },
   "amazon:90bb9c5fd457": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Amazon",
    "employer_checked": "2026-11-02",
    "employer_url": "https://www.amazon.jobs/en/jobs/10568206/site-reliability-engineer-amazon-ads-pubtech",
@@ -23523,7 +23536,8 @@
    "yoe": 4
   },
   "amazon:97055f61cc05": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Amazon",
    "employer_checked": "2026-11-01",
    "employer_url": "https://www.amazon.jobs/en/jobs/10569707/security-engineer-ii-avms-orchestration",
@@ -23810,7 +23824,7 @@
   "amazon:9a4202e12b96": {
    "checked_at": "2026-12-09",
    "company": "Amazon",
-   "employer_checked": "2026-12-03",
+   "employer_checked": "2026-12-10",
    "first_seen": "2026-11-18",
    "location": "North Reading, MA, USA",
    "posted_at": "2026-11-18",
@@ -26033,7 +26047,7 @@
    "yoe": 2
   },
   "amazon:bbed980f41e3": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Amazon",
    "first_seen": "2026-10-01",
    "location": "Seattle, WA",
@@ -27529,7 +27543,7 @@
    "yoe": 1
   },
   "amazon:d05766bfca1b": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Amazon",
    "first_seen": "2026-10-01",
    "location": "North Reading, MA",
@@ -28624,7 +28638,7 @@
    "yoe": 1
   },
   "amazon:dfc01b55dab1": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-10",
    "company": "Amazon",
    "first_seen": "2026-09-28",
    "location": "North Reading, MA",
@@ -33834,7 +33848,7 @@
    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0165144"
   },
   "amentum:fbb38f2f8b0e": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Amentum",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-05",
@@ -33935,7 +33949,7 @@
    "url": "https://www.linkedin.com/jobs/view/4468168554"
   },
   "american-bureau-of-shipping-abs:9c49bfcd9fb0": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "American Bureau of Shipping (ABS)",
    "first_seen": "2026-10-01",
    "location": "Knoxville, TN",
@@ -34071,7 +34085,8 @@
    "url": "https://www.linkedin.com/jobs/view/4484200863"
   },
   "american-cruise-lines:007ad9834cc7": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "American Cruise Lines",
    "first_seen": "2026-10-06",
    "location": "Sandy, UT",
@@ -34882,7 +34897,7 @@
    "workplace": "Hybrid"
   },
   "american-express:7e05e2cfe56a": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
    "company": "American Express",
    "employer_url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011304",
    "first_seen": "2026-09-24",
@@ -35836,7 +35851,8 @@
    "url": "https://www.linkedin.com/jobs/view/4490061341"
   },
   "american-family-insurance:ad3bab407476": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "American Family Insurance",
    "first_seen": "2026-09-25",
    "location": "Boston, MA",
@@ -36702,7 +36718,8 @@
    "url": "https://www.linkedin.com/jobs/view/4483644900"
   },
   "amtrust-financial-services-inc:9e20f540c90b": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "AmTrust Financial Services, Inc.",
    "first_seen": "2026-10-02",
    "location": "Greater Cleveland",
@@ -36894,7 +36911,7 @@
    "url": "https://www.linkedin.com/jobs/view/4477028041"
   },
   "analog-devices:ca300e778be9": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Analog Devices",
    "employer_checked": "2026-11-01",
    "employer_url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Associate-Embedded-Software-Engineer_R266131",
@@ -37086,7 +37103,7 @@
    "url": "https://www.linkedin.com/jobs/view/4487193355"
   },
   "andreessen-horowitz:e4f893516f77": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Andreessen Horowitz",
    "first_seen": "2026-10-06",
    "location": "San Francisco, CA",
@@ -37402,7 +37419,8 @@
    "url": "https://www.linkedin.com/jobs/view/4485672652"
   },
   "anduril-industries:dba3960c494b": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Anduril Industries",
    "first_seen": "2026-09-26",
    "location": "Waltham, MA",
@@ -37430,7 +37448,7 @@
    "url": "https://www.linkedin.com/jobs/view/4434936551"
   },
   "anduril-industries:fbc4ed9c6af3": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Anduril Industries",
    "first_seen": "2026-10-01",
    "location": "Fort Collins, CO",
@@ -48060,7 +48078,7 @@
    "url": "https://www.linkedin.com/jobs/view/4463354091"
   },
   "applab-systems-inc:0366f748d9d0": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "AppLab Systems, Inc",
    "first_seen": "2026-10-04",
    "location": "Austin, TX",
@@ -48074,7 +48092,7 @@
    "url": "https://www.linkedin.com/jobs/view/4474590755"
   },
   "applab-systems-inc:13716c5af169": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "AppLab Systems, Inc",
    "first_seen": "2026-10-01",
    "location": "Austin, TX",
@@ -48117,7 +48135,7 @@
    "url": "https://www.linkedin.com/jobs/view/4474701249"
   },
   "applab-systems-inc:630b95c5b53f": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "AppLab Systems, Inc",
    "first_seen": "2026-10-01",
    "location": "Sunnyvale, CA",
@@ -57484,7 +57502,8 @@
    "url": "https://www.linkedin.com/jobs/view/4436258780"
   },
   "applied-systems:b09b022e4ebe": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Applied Systems",
    "first_seen": "2026-09-29",
    "location": "Chicago, IL",
@@ -57557,7 +57576,7 @@
    "url": "https://www.linkedin.com/jobs/view/4454349781"
   },
   "applovin:ad50c288ef03": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "AppLovin",
    "first_seen": "2026-10-02",
    "location": "Palo Alto, CA",
@@ -57716,6 +57735,7 @@
    "url": "https://www.linkedin.com/jobs/view/4483775216"
   },
   "aquent:a8562f490d76": {
+   "checked_at": "2026-12-10",
    "company": "Aquent",
    "first_seen": "2026-11-17",
    "location": "San Francisco Bay Area",
@@ -57842,7 +57862,7 @@
    "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442881008"
   },
   "arc:93c9cbafcb70": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Arc",
    "employer_checked": "2026-11-02",
    "employer_url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442881008",
@@ -58930,7 +58950,8 @@
    "url": "https://www.linkedin.com/jobs/view/4471977028"
   },
   "arkansas-foundation-for-medical-care:bf37365a6896": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Arkansas Foundation for Medical Care",
    "first_seen": "2026-10-04",
    "location": "Little Rock, AR",
@@ -60076,7 +60097,7 @@
    "url": "https://www.linkedin.com/jobs/view/4420610958"
   },
   "assetmark:c3559e8ea3d8": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "AssetMark",
    "first_seen": "2026-10-05",
    "location": "Charlotte, NC",
@@ -60412,7 +60433,7 @@
    "url": "https://careers.astrion.us/jobs/24705?icims=1"
   },
   "astrion:338f32e0724b": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Astrion",
    "first_seen": "2026-10-01",
    "location": "Huntsville, AL",
@@ -60978,7 +60999,7 @@
    "url": "https://www.linkedin.com/jobs/view/4479766187"
   },
   "atlassian:18e86674b89e": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Atlassian",
    "first_seen": "2026-10-06",
    "location": "Seattle, WA",
@@ -61006,7 +61027,7 @@
    "url": "https://www.linkedin.com/jobs/view/4488458159"
   },
   "atlassian:1c0df9ea1edb": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Atlassian",
    "first_seen": "2026-10-01",
    "location": "Seattle, WA",
@@ -61088,7 +61109,7 @@
    "url": "https://www.linkedin.com/jobs/view/4479757635"
   },
   "atlassian:649bec480f46": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Atlassian",
    "first_seen": "2026-10-05",
    "location": "San Francisco, CA",
@@ -61239,7 +61260,7 @@
    "url": "https://job-boards.greenhouse.io/atoms/jobs/8869105002"
   },
   "atoms:23e7675f6761": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Atoms",
    "employer_checked": "2026-11-01",
    "employer_url": "https://job-boards.greenhouse.io/cssmerge/jobs/8457896002",
@@ -62413,7 +62434,7 @@
    "url": "https://www.linkedin.com/jobs/view/4477623617"
   },
   "av:20f777fcad5c": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "AV",
    "first_seen": "2026-10-07",
    "location": "Germantown, MD",
@@ -62624,7 +62645,7 @@
    "url": "https://www.linkedin.com/jobs/view/4475039372"
   },
   "availity:91e7080ee3f0": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Availity",
    "first_seen": "2026-09-30",
    "location": "",
@@ -62756,7 +62777,8 @@
    "url": "https://www.linkedin.com/jobs/view/4478169904"
   },
   "aveva:ba9075f20f70": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "AVEVA",
    "first_seen": "2026-10-01",
    "location": "San Leandro, CA",
@@ -63294,7 +63316,7 @@
    "url": "https://www.linkedin.com/jobs/view/4480407477"
   },
   "b4corp:7549810ad76c": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "B4Corp",
    "first_seen": "2026-10-06",
    "location": "Bethesda, MD",
@@ -63585,7 +63607,7 @@
    "url": "https://www.linkedin.com/jobs/view/4449874306"
   },
   "bae-systems-inc:618a074192b1": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "BAE Systems, Inc.",
    "first_seen": "2026-10-07",
    "location": "Fort Wayne, IN",
@@ -63785,7 +63807,7 @@
    "url": "https://www.linkedin.com/jobs/view/4487183505"
   },
   "bae-systems-inc:c1a5e6bc7455": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "BAE Systems, Inc.",
    "first_seen": "2026-10-06",
    "location": "San Diego, CA",
@@ -63915,7 +63937,7 @@
    "url": "https://www.linkedin.com/jobs/view/4448809403"
   },
   "bae-systems-inc:f7013d7daffa": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "BAE Systems, Inc.",
    "first_seen": "2026-10-04",
    "location": "Totowa, NJ",
@@ -67825,7 +67847,8 @@
    "url": "https://www.linkedin.com/jobs/view/4442361318"
   },
   "best-egg:2aaba5367e56": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Best Egg",
    "first_seen": "2026-10-02",
    "location": "New Castle County, DE",
@@ -68090,7 +68113,7 @@
    "url": "https://www.linkedin.com/jobs/view/4460094293"
   },
   "bigbear-ai:46e4d8276b48": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "BigBear.ai",
    "first_seen": "2026-10-06",
    "location": "Annapolis Junction, MD",
@@ -68261,7 +68284,7 @@
    "url": "https://www.linkedin.com/jobs/view/4489986831"
   },
   "bioivt:0eb9eb6cf5bb": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
    "company": "BioIVT",
    "first_seen": "2026-09-24",
    "location": "Maryland, United States",
@@ -68289,7 +68312,8 @@
    "url": "https://www.linkedin.com/jobs/view/4462407704"
   },
   "biorce:c11efad96333": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Biorce",
    "first_seen": "2026-09-27",
    "location": "Austin, TX",
@@ -69453,7 +69477,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473622361"
   },
   "bloomberg:fc28c75b1749": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Bloomberg",
    "first_seen": "2026-09-30",
    "location": "Princeton, NJ",
@@ -69482,7 +69506,7 @@
    "url": "https://www.linkedin.com/jobs/view/4484964732"
   },
   "blue-co-llc:c7254af51ccd": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Blue & Co., LLC",
    "first_seen": "2026-10-06",
    "location": "Indianapolis, IN",
@@ -69627,7 +69651,7 @@
    "url": "https://www.linkedin.com/jobs/view/4484082703"
   },
   "blue-origin:0052776a350a": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Blue Origin",
    "employer_checked": "2026-11-01",
    "employer_url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Infrastructure-DevOps-Software-Engineer-III_R71355",
@@ -69758,7 +69782,7 @@
    "url": "https://www.linkedin.com/jobs/view/4459532853"
   },
   "blue-origin:3319b68ff232": {
-   "checked_at": "2026-10-03",
+   "checked_at": "2026-12-10",
    "company": "Blue Origin",
    "first_seen": "2026-09-23",
    "location": "",
@@ -70618,7 +70642,8 @@
    "url": "https://www.linkedin.com/jobs/view/4470727254"
   },
   "bma:048929c5700f": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "BMA",
    "first_seen": "2026-10-04",
    "location": "Huntsville, AL",
@@ -70690,7 +70715,7 @@
    "url": "https://www.linkedin.com/jobs/view/4477458958"
   },
   "bnsf-railway:5450d0cf9228": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "BNSF Railway",
    "first_seen": "2026-10-04",
    "location": "United States",
@@ -70736,7 +70761,7 @@
    "url": "https://www.linkedin.com/jobs/view/4458216043"
   },
   "bny:67d8f5e2a60a": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "BNY",
    "employer_checked": "2026-10-31",
    "first_seen": "2026-10-07",
@@ -70814,7 +70839,7 @@
    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81251"
   },
   "bny:d6372027481b": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "BNY",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-06",
@@ -70829,7 +70854,7 @@
    "url": "https://www.linkedin.com/jobs/view/4458198950"
   },
   "bny:e679528d7770": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "BNY",
    "employer_checked": "2026-10-31",
    "first_seen": "2026-10-07",
@@ -70844,7 +70869,7 @@
    "url": "https://www.linkedin.com/jobs/view/4468207822"
   },
   "bny:f8d081011416": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "BNY",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-05",
@@ -75743,7 +75768,7 @@
    "url": "https://www.linkedin.com/jobs/view/4488517233"
   },
   "bof-careers:b1641e1a9e7a": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "BoF Careers",
    "first_seen": "2026-10-04",
    "location": "New York, NY",
@@ -75802,7 +75827,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472809068"
   },
   "boom-supersonic:7bab5c8b6ade": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Boom Supersonic",
    "first_seen": "2026-09-28",
    "location": "Englewood, CO",
@@ -75970,7 +75995,7 @@
    "url": "https://www.linkedin.com/jobs/view/4474337062"
   },
   "booz-allen-hamilton:0cf3d41a7857": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Booz Allen Hamilton",
    "first_seen": "2026-10-01",
    "location": "Honolulu, HI",
@@ -76936,7 +76961,8 @@
    "url": "https://www.linkedin.com/jobs/view/4427639105"
   },
   "booz-allen-hamilton:4bb59b2b8b7e": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Booz Allen Hamilton",
    "first_seen": "2026-09-24",
    "location": "Huntsville, AL",
@@ -77042,7 +77068,8 @@
    "url": "https://www.linkedin.com/jobs/view/4452306233"
   },
   "booz-allen-hamilton:55272c530784": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Booz Allen Hamilton",
    "first_seen": "2026-09-24",
    "location": "Norfolk, VA",
@@ -77991,7 +78018,8 @@
    "url": "https://www.linkedin.com/jobs/view/4443444335"
   },
   "booz-allen-hamilton:979b49cd21fb": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Booz Allen Hamilton",
    "first_seen": "2026-10-02",
    "location": "Fort Walton Beach, FL",
@@ -80815,7 +80843,7 @@
    "url": "https://bostonscientific.eightfold.ai/careers/job/563602813501949"
   },
   "boston-university:c4575089967b": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Boston University",
    "first_seen": "2026-10-05",
    "location": "Boston, MA",
@@ -80948,7 +80976,7 @@
    "url": "https://www.linkedin.com/jobs/view/4476199045"
   },
   "bowman-consulting:0a7850bae9e2": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Bowman Consulting",
    "first_seen": "2026-09-29",
    "location": "Reston, VA",
@@ -80978,6 +81006,8 @@
    "url": "https://www.linkedin.com/jobs/view/4473010428"
   },
   "box:6667281f3523": {
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Box",
    "first_seen": "2026-11-13",
    "location": "Redwood City, CA, USA",
@@ -81152,7 +81182,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473989585"
   },
   "brain-co:69bb84f1b2e7": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Brain Co.",
    "first_seen": "2026-10-01",
    "location": "New York, NY",
@@ -81395,7 +81425,7 @@
    "url": "https://www.linkedin.com/jobs/view/4424442430"
   },
   "brevan-howard:99ed7238657a": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Brevan Howard",
    "employer_checked": "2026-11-01",
    "employer_url": "https://wd3.myworkdaysite.com/en-US/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading-Technology-Software-Engineer--New-York_JR101597",
@@ -82567,7 +82597,7 @@
    "url": "https://www.linkedin.com/jobs/view/4449769911"
   },
   "brown-brothers-harriman:562f53ff69fc": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Brown Brothers Harriman",
    "first_seen": "2026-10-01",
    "location": "New York, United States",
@@ -82610,7 +82640,7 @@
    "url": "https://www.linkedin.com/jobs/view/4455469775"
   },
   "brown-brothers-harriman:cb9d4938e842": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Brown Brothers Harriman",
    "first_seen": "2026-10-07",
    "location": "Boston, MA",
@@ -82816,7 +82846,7 @@
    "url": "https://www.linkedin.com/jobs/view/4398548208"
   },
   "btig:0ae73da095db": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "BTIG",
    "first_seen": "2026-10-02",
    "location": "San Francisco, CA",
@@ -84231,7 +84261,7 @@
    "url": "https://jobs.bytedance.com/en/position/7672626707586746629/detail"
   },
   "bytedance:a0f27c8e658b": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "ByteDance",
    "first_seen": "2026-10-01",
    "location": "Seattle, WA",
@@ -85203,7 +85233,7 @@
    "url": "https://www.linkedin.com/jobs/view/4468900482"
   },
   "caci-international-inc:149b36536b20": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "CACI International Inc",
    "first_seen": "2026-10-01",
    "location": "Chantilly, VA",
@@ -86447,7 +86477,7 @@
    "url": "https://www.linkedin.com/jobs/view/4447199150"
   },
   "cadence:9014b181b0d5": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Cadence",
    "first_seen": "2026-10-05",
    "location": "Livonia, MI",
@@ -86476,7 +86506,7 @@
    "url": "https://www.linkedin.com/jobs/view/4491550742"
   },
   "cae:20535b2c0b14": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "CAE",
    "first_seen": "2026-10-01",
    "location": "Tampa, FL",
@@ -87150,7 +87180,7 @@
    "url": "https://www.linkedin.com/jobs/view/4429106316"
   },
   "candid-health:ef23f17c8a23": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Candid Health",
    "first_seen": "2026-10-02",
    "location": "San Francisco, CA",
@@ -87820,7 +87850,7 @@
    "url": "https://www.linkedin.com/jobs/view/4477060735"
   },
   "capgemini:e3853378a6fd": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Capgemini",
    "first_seen": "2026-09-30",
    "location": "Boston, MA",
@@ -87989,7 +88019,7 @@
    "url": "https://www.linkedin.com/jobs/view/4479648719"
   },
   "capital-group:f5c813c29060": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Capital Group",
    "first_seen": "2026-10-01",
    "location": "Charlotte, NC",
@@ -91195,7 +91225,7 @@
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1002484-1"
   },
   "capital-one:40f4cf4fa28e": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Capital One",
    "employer_url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Front-end-Engineer-5-SEO---Shopping--Remote-eligible-_R1002794-1",
    "first_seen": "2026-10-06",
@@ -95437,7 +95467,7 @@
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Cambridge-MA/Lead-Software-Engineer--Full-Stack--Python--TypeScript--AWS-_R999409-1"
   },
   "capital-one:9d67d71ede2f": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Capital One",
    "employer_url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-4---Payment-Networks_R1001573-1",
    "first_seen": "2026-10-02",
@@ -97646,7 +97676,7 @@
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/AI-Engineer-5--AI-Foundations-_R1004112-1"
   },
   "capital-one:c7702edd0c2e": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Capital One",
    "employer_url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Security-Engineer-4--Palo-Alto-_R1002709-1",
    "first_seen": "2026-10-02",
@@ -100232,7 +100262,7 @@
    "url": "https://www.linkedin.com/jobs/view/4386787265"
   },
   "captech:803281f44f11": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
    "company": "CapTech",
    "first_seen": "2026-09-26",
    "location": "Chicago, IL",
@@ -100628,7 +100658,8 @@
    "url": "https://www.linkedin.com/jobs/view/4473960704"
   },
   "careoregon:3b25bc6f8eb3": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "CareOregon",
    "first_seen": "2026-10-01",
    "location": "Montana, United States",
@@ -100672,7 +100703,8 @@
    "url": "https://www.linkedin.com/jobs/view/4473959764"
   },
   "careoregon:fa15899120a6": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "CareOregon",
    "first_seen": "2026-10-01",
    "location": "Idaho, United States",
@@ -100699,7 +100731,8 @@
    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Full-Stack-AI-Development-Intern-1_R14181"
   },
   "caresource:7f4263d187ed": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "CareSource",
    "first_seen": "2026-10-02",
    "location": "United States",
@@ -101557,7 +101590,7 @@
    "url": "https://www.linkedin.com/jobs/view/4479205061"
   },
   "cboe-global-markets:15f9d3bd10b4": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Cboe Global Markets",
    "first_seen": "2026-10-03",
    "location": "Kansas City, MO",
@@ -101599,7 +101632,7 @@
    "url": "https://www.linkedin.com/jobs/view/4478583937"
   },
   "cboe-global-markets:b01e2b9cde85": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Cboe Global Markets",
    "first_seen": "2026-09-30",
    "location": "Chicago, IL",
@@ -102953,6 +102986,7 @@
    "url": "https://www.linkedin.com/jobs/view/4477624142"
   },
   "cgi:288b775baffb": {
+   "checked_at": "2026-12-10",
    "company": "CGI",
    "first_seen": "2026-10-27",
    "location": "Plano, TX, USA",
@@ -102966,7 +103000,8 @@
    "url": "https://www.linkedin.com/jobs/view/4476119800"
   },
   "cgi:34094011da17": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "CGI",
    "first_seen": "2026-09-29",
    "location": "Lafayette, LA",
@@ -103225,7 +103260,8 @@
    "url": "https://www.linkedin.com/jobs/view/4473061658"
   },
   "cgi:db1a7e455100": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "CGI",
    "first_seen": "2026-10-05",
    "location": "Cary, NC",
@@ -103286,7 +103322,7 @@
   "chalk:432bd335a19f": {
    "applied_on": "2026-10-28",
    "applied_via": "autoapply",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Chalk",
    "employer_url": "https://jobs.ashbyhq.com/chalk/927c74a5-1b40-490d-b3be-a29baec4db6f/application?embed=true",
    "first_seen": "2026-10-07",
@@ -103536,7 +103572,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473735172"
   },
   "charles-river-associates:e83989ff49af": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Charles River Associates",
    "first_seen": "2026-10-05",
    "location": "Boston, MA",
@@ -103883,7 +103919,7 @@
    "url": "https://career-schwab.icims.com/jobs/126228/job?mobile=true&needsRedirect=false"
   },
   "charta-health:029431e57ae1": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Charta Health",
    "first_seen": "2026-10-06",
    "location": "San Francisco, CA",
@@ -104281,7 +104317,8 @@
    "url": "https://www.linkedin.com/jobs/view/4477464374"
   },
   "chewy:a304f2250ea7": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Chewy",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-05",
@@ -104501,7 +104538,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8573625002?gh_jid=8573625002"
   },
   "chime:554167f81c2c": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Chime",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-06",
@@ -105013,7 +105050,7 @@
    "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/WaveLogic-Software-Intern--Summer-2027-_R031695"
   },
   "ciena:cef4e47be050": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-10",
    "company": "Ciena",
    "first_seen": "2026-09-26",
    "location": "Atlanta, GA",
@@ -108002,7 +108039,7 @@
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer---CHG--Hybrid-_2023279"
   },
   "cisco:d5455169c6ef": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Cisco",
    "employer_checked": "2026-11-07",
    "first_seen": "2026-10-09",
@@ -109068,7 +109105,7 @@
    "url": "https://www.linkedin.com/jobs/view/4449305591"
   },
   "cj:b8fed14c30c5": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "CJ",
    "first_seen": "2026-10-06",
    "location": "Agoura Hills, CA",
@@ -109396,7 +109433,8 @@
    "url": "https://www.linkedin.com/jobs/view/4474523111"
   },
   "clay:f2cfa6db3b2c": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Clay",
    "first_seen": "2026-10-02",
    "location": "New York City Metropolitan Area",
@@ -110612,7 +110650,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472249725"
   },
   "cme-group:d2d3413e414b": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "CME Group",
    "first_seen": "2026-10-02",
    "location": "Chicago, IL",
@@ -110638,7 +110676,8 @@
    "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Software-Engineering-Internship---Summer-2027_34821"
   },
   "cna-insurance:7ad224b67627": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "CNA Insurance",
    "first_seen": "2026-09-28",
    "location": "Chicago, IL",
@@ -111533,7 +111572,8 @@
    "url": "https://www.linkedin.com/jobs/view/4487348945"
   },
   "cognizant:27fd4c10afe7": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Cognizant",
    "first_seen": "2026-10-05",
    "location": "Las Vegas, NV",
@@ -111800,7 +111840,7 @@
    "url": "https://www.linkedin.com/jobs/view/4354823548"
   },
   "cohere:2d08a7fbbe92": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Cohere",
    "first_seen": "2026-09-28",
    "location": "San Francisco, CA",
@@ -111915,7 +111955,8 @@
    "url": "https://www.linkedin.com/jobs/view/4484580704"
   },
   "coherent-corp:3c8b5d3ccb97": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Coherent Corp.",
    "first_seen": "2026-10-01",
    "location": "Horseheads, NY",
@@ -112774,7 +112815,7 @@
    "url": "https://www.linkedin.com/jobs/view/4467980655"
   },
   "collins-aerospace:57f2a6a29da1": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Collins Aerospace",
    "first_seen": "2026-09-29",
    "location": "Cedar Rapids, IA",
@@ -113035,7 +113076,7 @@
    "url": "https://www.linkedin.com/jobs/view/4463586562"
   },
   "collins-aerospace:c815cb1d2aba": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Collins Aerospace",
    "employer_checked": "2026-10-31",
    "employer_url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Software-Engineer---ARINC661-Graphics_01880175",
@@ -113066,7 +113107,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472099101"
   },
   "collins-aerospace:d71f87c89174": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Collins Aerospace",
    "first_seen": "2026-09-30",
    "location": "Cedar Rapids, IA",
@@ -113081,7 +113122,7 @@
    "url": "https://www.linkedin.com/jobs/view/4463580566"
   },
   "collins-aerospace:d72a2769d653": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Collins Aerospace",
    "first_seen": "2026-10-01",
    "location": "Cedar Rapids, IA",
@@ -113887,7 +113928,7 @@
    "url": "https://www.linkedin.com/jobs/view/4475331972"
   },
   "compass:80366f8ea501": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Compass",
    "first_seen": "2026-10-01",
    "location": "Aventura, FL",
@@ -114239,7 +114280,7 @@
    "url": "https://www.linkedin.com/jobs/view/4463542307"
   },
   "conduent:e0f49f9e5f6f": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Conduent",
    "first_seen": "2026-10-02",
    "location": "Atlanta, GA",
@@ -114403,7 +114444,7 @@
   "confido:af97f97b2405": {
    "checked_at": "2026-12-08",
    "company": "Confido",
-   "employer_checked": "2026-12-03",
+   "employer_checked": "2026-12-10",
    "first_seen": "2026-11-10",
    "location": "New York, NY, USA",
    "posted_at": "2026-11-09",
@@ -114519,7 +114560,7 @@
    "url": "https://www.linkedin.com/jobs/view/4455484378"
   },
   "consensus-cloud-solutions:1751d32cbb35": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Consensus Cloud Solutions",
    "first_seen": "2026-10-05",
    "location": "United States",
@@ -114563,7 +114604,7 @@
    "url": "https://www.linkedin.com/jobs/view/4435010369"
   },
   "constant-contact:580b81e67f9e": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Constant Contact",
    "first_seen": "2026-10-05",
    "location": "Waltham, MA",
@@ -114653,7 +114694,7 @@
    "url": "https://www.linkedin.com/jobs/view/4475586925"
   },
   "constellation-west:3358e5541611": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Constellation West",
    "first_seen": "2026-09-30",
    "location": "Washington, DC",
@@ -114667,7 +114708,7 @@
    "url": "https://www.linkedin.com/jobs/view/4371057098"
   },
   "constellation:785633014547": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Constellation",
    "first_seen": "2026-10-05",
    "location": "Baltimore, MD",
@@ -114899,7 +114940,8 @@
    "url": "https://americas-cookmedical.icims.com/jobs/20446/job?mobile=true&needsRedirect=false"
   },
   "cooper-s-hawk-winery-and-restaurants:bd4e2b6198e9": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Cooper's Hawk Winery and Restaurants",
    "first_seen": "2026-10-07",
    "location": "Downers Grove, IL",
@@ -114987,7 +115029,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472454971"
   },
   "core-one:6f7940604107": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Core One",
    "first_seen": "2026-10-05",
    "location": "Tampa, FL",
@@ -115425,7 +115467,8 @@
    "url": "https://job-boards.greenhouse.io/allcareers/jobs/8692383002"
   },
   "cosm:ba0dc2f5c2bc": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Cosm",
    "first_seen": "2026-10-02",
    "location": "El Segundo, CA",
@@ -117113,7 +117156,7 @@
    "url": "https://www.linkedin.com/jobs/view/4454870348"
   },
   "crowe:3a1c7b479b1b": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
    "company": "Crowe",
    "first_seen": "2026-09-28",
    "location": "Sarasota, FL",
@@ -117533,7 +117576,7 @@
    "url": "https://www.linkedin.com/jobs/view/4454827217"
   },
   "crowe:85063a5e11a1": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Crowe",
    "first_seen": "2026-09-28",
    "location": "Dallas, TX",
@@ -117979,7 +118022,7 @@
    "url": "https://www.linkedin.com/jobs/view/4454824312"
   },
   "crowe:c38e2420048f": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
    "company": "Crowe",
    "first_seen": "2026-09-28",
    "location": "Columbus, OH",
@@ -118571,7 +118614,8 @@
    "url": "https://www.linkedin.com/jobs/view/4478640032"
   },
   "csi-companies:4446abdb75d1": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "CSI Companies",
    "first_seen": "2026-10-09",
    "location": "Jacksonville, FL",
@@ -120739,7 +120783,8 @@
    "url": "https://www.linkedin.com/jobs/view/4450240549"
   },
   "daley-and-associates-llc:ec09595ed37d": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Daley And Associates, LLC",
    "first_seen": "2026-09-28",
    "location": "Boston, MA",
@@ -122119,7 +122164,8 @@
    "url": "https://www.linkedin.com/jobs/view/4470626272"
   },
   "dcca:3739252d98fb": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "DCCA",
    "first_seen": "2026-09-30",
    "location": "Annapolis Junction, MD",
@@ -122586,7 +122632,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472793897"
   },
   "defcon-ai:b218d464902c": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "DEFCON AI",
    "first_seen": "2026-10-01",
    "location": "McLean, VA",
@@ -123335,7 +123381,7 @@
    "url": "https://www.linkedin.com/jobs/view/4469110570"
   },
   "deloitte:0ffc15043e47": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-09-30",
    "location": "Detroit, MI",
@@ -123674,7 +123720,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473080880"
   },
   "deloitte:1c87871dc6b6": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-09-24",
    "location": "McLean, VA",
@@ -123816,7 +123862,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472220362"
   },
   "deloitte:25658cdd2528": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-09-30",
    "location": "Philadelphia, PA",
@@ -124284,7 +124330,8 @@
    "url": "https://www.linkedin.com/jobs/view/4475762359"
   },
   "deloitte:3fdb4b387e1f": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-10-09",
    "location": "Wichita, KS",
@@ -124592,7 +124639,8 @@
    "url": "https://www.linkedin.com/jobs/view/4462783131"
   },
   "deloitte:4ce165b5ddfa": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-10-06",
    "location": "Washington, DC",
@@ -125118,7 +125166,8 @@
    "url": "https://www.linkedin.com/jobs/view/4473915983"
   },
   "deloitte:6efece957ba0": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-10-09",
    "location": "",
@@ -125162,7 +125211,7 @@
    "url": "https://www.linkedin.com/jobs/view/4462773244"
   },
   "deloitte:742338e8bbcd": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-10-04",
    "location": "Raleigh, NC",
@@ -125408,7 +125457,8 @@
    "url": "https://www.linkedin.com/jobs/view/4471162197"
   },
   "deloitte:80f8b2133909": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-10-09",
    "location": "",
@@ -125509,7 +125559,8 @@
    "url": "https://www.linkedin.com/jobs/view/4473920782"
   },
   "deloitte:87a11518c3a3": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-09-27",
    "location": "Mechanicsburg, PA",
@@ -125828,7 +125879,8 @@
    "url": "https://www.linkedin.com/jobs/view/4470265887"
   },
   "deloitte:a5aff8cc3cb7": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-10-09",
    "location": "Grand Rapids, MI",
@@ -126157,7 +126209,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471154605"
   },
   "deloitte:bc53b0a23c1d": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-09-28",
    "location": "Detroit, MI",
@@ -126416,7 +126468,7 @@
    "url": "https://www.linkedin.com/jobs/view/4438210516"
   },
   "deloitte:cbb71eb5ef14": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-09-28",
    "location": "Richmond, VA",
@@ -126430,7 +126482,8 @@
    "url": "https://www.linkedin.com/jobs/view/4426724829"
   },
   "deloitte:cca2708d42d4": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-10-09",
    "location": "Miami, FL",
@@ -126575,7 +126628,8 @@
    "url": "https://www.linkedin.com/jobs/view/4473921787"
   },
   "deloitte:d790f27c9b12": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-10-09",
    "location": "Detroit, MI",
@@ -126881,7 +126935,8 @@
    "url": "https://www.linkedin.com/jobs/view/4473089592"
   },
   "deloitte:ebdfbc135a6c": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-10-09",
    "location": "Midland, MI",
@@ -126895,7 +126950,7 @@
    "url": "https://www.linkedin.com/jobs/view/4475166940"
   },
   "deloitte:ec4b7f0e4ab4": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-10-01",
    "location": "McLean, VA",
@@ -127187,7 +127242,7 @@
    "url": "https://www.linkedin.com/jobs/view/4475168866"
   },
   "deloitte:fce4551b778c": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Deloitte",
    "first_seen": "2026-10-01",
    "location": "Arlington, VA",
@@ -128047,7 +128102,7 @@
    "url": "https://www.linkedin.com/jobs/view/4478611667"
   },
   "direct-supply:0b9eaa7781b8": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Direct Supply",
    "first_seen": "2026-10-04",
    "location": "Milwaukee, WI",
@@ -128061,7 +128116,7 @@
    "url": "https://www.linkedin.com/jobs/view/4466498952"
   },
   "direct-supply:844bf6981902": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Direct Supply",
    "first_seen": "2026-10-03",
    "location": "Milwaukee, WI",
@@ -128540,7 +128595,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472822338"
   },
   "dla-piper:2548afec0603": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "DLA Piper",
    "first_seen": "2026-09-29",
    "location": "Short Hills, NJ",
@@ -130524,7 +130579,8 @@
    "url": "https://www.linkedin.com/jobs/view/4454406592"
   },
   "drivetime:3dbcdbe18ef2": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "DriveTime",
    "first_seen": "2026-09-28",
    "location": "Tempe, AZ",
@@ -130749,7 +130805,8 @@
    "url": "https://www.linkedin.com/jobs/view/4341276994"
   },
   "drw:5cce917ceb56": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "DRW",
    "first_seen": "2026-10-02",
    "location": "Chicago, IL",
@@ -131953,7 +132010,7 @@
    "url": "https://eaiti.applytojob.com/apply/Y16NUsHVnd/Entry-Level-Software-Developer"
   },
   "eai-technologies:a2b8da9052f8": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EAi Technologies",
    "first_seen": "2026-10-06",
    "location": "Vienna, VA",
@@ -132130,7 +132187,7 @@
    "url": "https://www.linkedin.com/jobs/view/4485765057"
   },
   "eaton:02b6cdea6109": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Eaton",
    "first_seen": "2026-10-07",
    "location": "Beachwood, OH",
@@ -132602,7 +132659,7 @@
    "url": "https://www.linkedin.com/jobs/view/4474636458"
   },
   "ecpi-university:c1e648edce3b": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "ECPI University",
    "first_seen": "2026-10-05",
    "location": "Virginia Beach, VA",
@@ -132661,7 +132718,7 @@
    "url": "https://www.linkedin.com/jobs/view/4479072660"
   },
   "ecs:76236f7dde00": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "ECS",
    "first_seen": "2026-10-02",
    "location": "Fairfax, VA",
@@ -133213,7 +133270,7 @@
    "url": "https://job-boards.greenhouse.io/eikontherapeutics/jobs/5234127007"
   },
   "eitacies-inc:2e2389c98561": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "EITACIES Inc.",
    "first_seen": "2026-09-30",
    "location": "Santa Clara, CA",
@@ -133228,7 +133285,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472174215"
   },
   "eitacies-inc:4945512f6e03": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "EITACIES Inc.",
    "first_seen": "2026-09-30",
    "location": "Phoenix, AZ",
@@ -133655,7 +133712,7 @@
    "url": "https://www.linkedin.com/jobs/view/4477222403"
   },
   "elevate-infrastructure:c6b974644e1b": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
    "company": "Elevate Infrastructure",
    "first_seen": "2026-09-24",
    "location": "Washington, NC",
@@ -134729,7 +134786,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472646413"
   },
   "ema:b5abd89db4f8": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Ema",
    "first_seen": "2026-10-03",
    "location": "San Francisco Bay Area",
@@ -135375,7 +135432,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471401373"
   },
   "emerson:761202024fe0": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Emerson",
    "employer_checked": "2026-10-31",
    "first_seen": "2026-10-07",
@@ -136579,7 +136636,7 @@
    "url": "https://www.linkedin.com/jobs/view/4478150591"
   },
   "empower-ai:4b9cfc0b93c0": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Empower AI",
    "first_seen": "2026-10-01",
    "location": "Quantico, VA",
@@ -137440,7 +137497,8 @@
    "url": "https://www.linkedin.com/jobs/view/4455386760"
   },
   "enlighten:fd9d1a1a16ba": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Enlighten",
    "first_seen": "2026-10-03",
    "location": "Greenville, SC",
@@ -137652,7 +137710,7 @@
    "url": "https://www.linkedin.com/jobs/view/4480550872"
   },
   "entarian:21f2d0d3cd49": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Entarian",
    "first_seen": "2026-10-05",
    "location": "Norfolk, VA",
@@ -138131,7 +138189,7 @@
    "url": "https://www.linkedin.com/jobs/view/4321394018"
   },
   "epic:6958a08f0ab1": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Epic",
    "first_seen": "2026-10-05",
    "location": "Madison, WI",
@@ -138243,7 +138301,7 @@
    "url": "https://www.linkedin.com/jobs/view/4363397624"
   },
   "epic:c61d3de9c31b": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Epic",
    "first_seen": "2026-10-04",
    "location": "River Falls, WI",
@@ -138286,7 +138344,8 @@
    "url": "https://www.linkedin.com/jobs/view/4321363979"
   },
   "epicor:14538e8f1377": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Epicor",
    "first_seen": "2026-10-02",
    "location": "Lehi, UT",
@@ -138415,7 +138474,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471915727"
   },
   "epsilon:ab610755e8f3": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Epsilon",
    "first_seen": "2026-10-01",
    "location": "Irving, TX",
@@ -138972,7 +139031,7 @@
    "url": "https://www.linkedin.com/jobs/view/4431898401"
   },
   "esri:2384c8732744": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Esri",
    "first_seen": "2026-10-07",
    "location": "Redlands, CA",
@@ -139172,7 +139231,8 @@
    "url": "https://www.linkedin.com/jobs/view/4472737930"
   },
   "etegent-technologies:213a2460f3a4": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Etegent Technologies",
    "first_seen": "2026-09-30",
    "location": "Beavercreek, OH",
@@ -139348,7 +139408,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471171923"
   },
   "eulerity:99f6713f2417": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Eulerity",
    "first_seen": "2026-10-01",
    "location": "",
@@ -139362,7 +139422,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473965083"
   },
   "euna-solutions:0fa5ab4f66fe": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Euna Solutions",
    "first_seen": "2026-10-09",
    "location": "Atlanta, GA",
@@ -139404,7 +139464,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472005759"
   },
   "evenup:0d46fa9681ff": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "EvenUp",
    "first_seen": "2026-10-01",
    "location": "San Francisco, CA",
@@ -139619,7 +139679,7 @@
    "url": "https://www.linkedin.com/jobs/view/4474999672"
   },
   "everpure:dc3e77487977": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Everpure",
    "first_seen": "2026-10-06",
    "location": "Santa Clara, CA",
@@ -141302,7 +141362,7 @@
    "url": "https://www.linkedin.com/jobs/view/4474166300"
   },
   "exiger:474b381d4054": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Exiger",
    "first_seen": "2026-10-02",
    "location": "Richmond, VA",
@@ -142684,7 +142744,7 @@
    "url": "https://www.linkedin.com/jobs/view/4486469957"
   },
   "ey:010742ca4a22": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-09",
    "location": "Greenville, SC",
@@ -142768,7 +142828,8 @@
    "url": "https://www.linkedin.com/jobs/view/4474646449"
   },
   "ey:0dc7815153ab": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-05",
    "location": "Alpharetta, GA",
@@ -142796,7 +142857,7 @@
    "url": "https://www.linkedin.com/jobs/view/4439434973"
   },
   "ey:1a8fb6efff83": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-09",
    "location": "San Diego, CA",
@@ -142824,7 +142885,7 @@
    "url": "https://www.linkedin.com/jobs/view/4439437990"
   },
   "ey:218bc8d574f1": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-09",
    "location": "Westlake Village, CA",
@@ -142866,7 +142927,7 @@
    "url": "https://www.linkedin.com/jobs/view/4439444746"
   },
   "ey:3120247d3bed": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-09",
    "location": "Kansas City, MO",
@@ -142880,7 +142941,7 @@
    "url": "https://www.linkedin.com/jobs/view/4439434966"
   },
   "ey:32c3fe3fde70": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-09",
    "location": "Memphis, TN",
@@ -142994,7 +143055,7 @@
    "url": "https://www.linkedin.com/jobs/view/4439440834"
   },
   "ey:5ef2850068ce": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-09",
    "location": "Grand Rapids, MI",
@@ -143008,7 +143069,7 @@
    "url": "https://www.linkedin.com/jobs/view/4439455107"
   },
   "ey:5f329281e3fa": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-06",
    "location": "McLean, VA",
@@ -143022,7 +143083,7 @@
    "url": "https://www.linkedin.com/jobs/view/4474642696"
   },
   "ey:612f1b91e68c": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-06",
    "location": "Raleigh, NC",
@@ -143106,7 +143167,7 @@
    "url": "https://www.linkedin.com/jobs/view/4465599790"
   },
   "ey:76119e6eb7d0": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-09",
    "location": "San Jose, CA",
@@ -143190,7 +143251,7 @@
    "url": "https://www.linkedin.com/jobs/view/4439455111"
   },
   "ey:8c5c4a825b15": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-09",
    "location": "Rochester, NY",
@@ -143232,7 +143293,7 @@
    "url": "https://www.linkedin.com/jobs/view/4465592881"
   },
   "ey:9409bc684c78": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-09",
    "location": "Raleigh, NC",
@@ -143358,7 +143419,7 @@
    "url": "https://www.linkedin.com/jobs/view/4477938662"
   },
   "ey:eadccc852213": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-09",
    "location": "Phoenix, AZ",
@@ -143386,7 +143447,7 @@
    "url": "https://www.linkedin.com/jobs/view/4439443750"
   },
   "ey:ef2476cd043a": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "EY",
    "first_seen": "2026-10-09",
    "location": "Richmond, VA",
@@ -143529,7 +143590,7 @@
    "url": "https://www.linkedin.com/jobs/view/4470637577"
   },
   "f5:1f3bde761aba": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "F5",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-05",
@@ -143544,7 +143605,7 @@
    "url": "https://www.linkedin.com/jobs/view/4475879972"
   },
   "f5:2267643a6f64": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "F5",
    "first_seen": "2026-09-30",
    "location": "Reston, VA",
@@ -143699,7 +143760,7 @@
    "url": "https://www.linkedin.com/jobs/view/4480512641"
   },
   "factory:5e6abb09e386": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Factory",
    "first_seen": "2026-10-03",
    "location": "San Francisco, CA",
@@ -144387,6 +144448,8 @@
    "url": "https://www.linkedin.com/jobs/view/4480005521"
   },
   "fde-times:c18337812479": {
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "FDE Times",
    "first_seen": "2026-11-08",
    "location": "San Francisco County, CA, USA",
@@ -145578,7 +145641,7 @@
    "url": "https://www.linkedin.com/jobs/view/4462892070"
   },
   "fieldai:9493609e0836": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "FieldAI",
    "first_seen": "2026-10-05",
    "location": "Boston, MA",
@@ -145927,7 +145990,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6231582004?gh_jid=6231582004"
   },
   "figma:65bcd7f258d3": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Figma",
    "employer_url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004",
    "first_seen": "2026-10-06",
@@ -146218,7 +146281,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/5790627004?gh_jid=5790627004"
   },
   "figma:df1a89e39818": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Figma",
    "employer_url": "https://boards.greenhouse.io/figma/jobs/5551686004?gh_jid=5551686004",
    "first_seen": "2026-09-28",
@@ -146568,7 +146631,8 @@
    "url": "https://www.linkedin.com/jobs/view/4469506292"
   },
   "fireworks-ai:ce26b69be11f": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Fireworks AI",
    "first_seen": "2026-09-30",
    "location": "New York, NY",
@@ -146940,7 +147004,7 @@
    "url": "https://www.linkedin.com/jobs/view/4483914138"
   },
   "first-fun:650dc7fae921": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "First Fun",
    "first_seen": "2026-10-04",
    "location": "Santa Clara, CA",
@@ -147834,7 +147898,7 @@
    "url": "https://www.linkedin.com/jobs/view/4441385261"
   },
   "fluidstack:09804e44cc06": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Fluidstack",
    "first_seen": "2026-09-30",
    "location": "Seattle, WA",
@@ -147891,7 +147955,7 @@
    "url": "https://www.linkedin.com/jobs/view/4441372843"
   },
   "fluidstack:5c34309f058f": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Fluidstack",
    "first_seen": "2026-09-30",
    "location": "Austin, TX",
@@ -147976,7 +148040,7 @@
    "url": "https://www.linkedin.com/jobs/view/4436053138"
   },
   "fluidstack:9dd11846ac8b": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Fluidstack",
    "first_seen": "2026-10-01",
    "location": "San Francisco, CA",
@@ -147990,7 +148054,7 @@
    "url": "https://www.linkedin.com/jobs/view/4436036818"
   },
   "fluidstack:ae00ed634d0d": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Fluidstack",
    "first_seen": "2026-09-30",
    "location": "Austin, TX",
@@ -148034,7 +148098,7 @@
    "url": "https://www.linkedin.com/jobs/view/4441378507"
   },
   "fluidstack:e16a4dc8cd7e": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Fluidstack",
    "first_seen": "2026-10-01",
    "location": "New York, NY",
@@ -148395,7 +148459,7 @@
    "url": "https://www.linkedin.com/jobs/view/4463861999"
   },
   "footprint:b95a65d7c888": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Footprint",
    "first_seen": "2026-10-04",
    "location": "New York, NY",
@@ -148685,7 +148749,8 @@
    "url": "https://www.linkedin.com/jobs/view/4472079848"
   },
   "formfactor-inc:44ecbc1192b3": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "FormFactor Inc.",
    "first_seen": "2026-10-04",
    "location": "Farmers Branch, TX",
@@ -148785,7 +148850,7 @@
    "url": "https://www.linkedin.com/jobs/view/4490165607"
   },
   "fortinet:091ae117f252": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Fortinet",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-06",
@@ -148988,7 +149053,7 @@
    "url": "https://www.linkedin.com/jobs/view/4491362216"
   },
   "fotomill-studios-limited:1172eb96c5a0": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "FOTOMILL STUDIOS LIMITED",
    "first_seen": "2026-10-05",
    "location": "Fairborn, OH",
@@ -149454,7 +149519,8 @@
    "url": "https://www.linkedin.com/jobs/view/4448610989"
   },
   "freedom-technology-solutions-group-llc:578b7e6417ce": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Freedom Technology Solutions Group, LLC",
    "employer_checked": "2026-11-07",
    "first_seen": "2026-10-09",
@@ -149499,7 +149565,8 @@
    "url": "https://www.linkedin.com/jobs/view/4448612867"
   },
   "freedom-technology-solutions-group-llc:e58722112081": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Freedom Technology Solutions Group, LLC",
    "employer_checked": "2026-11-01",
    "employer_url": "https://job-boards.greenhouse.io/freedomconsulting/jobs/5189747007",
@@ -149776,7 +149843,7 @@
    "url": "https://www.linkedin.com/jobs/view/4442876386"
   },
   "fti-defense-frontier-technology-inc:3cee2e7a50a9": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "FTI Defense - Frontier Technology Inc.",
    "first_seen": "2026-10-01",
    "location": "Norfolk, VA",
@@ -149804,7 +149871,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473986442"
   },
   "fti-defense-frontier-technology-inc:a8fe6c0f048b": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "FTI Defense - Frontier Technology Inc.",
    "first_seen": "2026-09-30",
    "location": "Norfolk, VA",
@@ -150099,7 +150166,7 @@
    "url": "https://www.linkedin.com/jobs/view/4470321703"
   },
   "full-visibility-llc:eedf318fd923": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Full Visibility LLC",
    "first_seen": "2026-10-02",
    "location": "Huntsville, AL",
@@ -151200,7 +151267,8 @@
    "url": "https://www.linkedin.com/jobs/view/4476360908"
   },
   "fusion92:2049672c8bc3": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Fusion92",
    "first_seen": "2026-10-09",
    "location": "",
@@ -151228,7 +151296,7 @@
    "url": "https://www.linkedin.com/jobs/view/4476379141"
   },
   "fusion92:e0defb39d70d": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Fusion92",
    "first_seen": "2026-10-06",
    "location": "Chicago, IL",
@@ -151389,7 +151457,8 @@
    "url": "https://www.linkedin.com/jobs/view/4491805863"
   },
   "fwi-fedwriters-inc:5aa28f4abde2": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "FWI (FedWriters, Inc.)",
    "first_seen": "2026-09-28",
    "location": "Arlington, VA",
@@ -151596,7 +151665,7 @@
    "url": "https://www.linkedin.com/jobs/view/4478606025"
   },
   "galent:5bffc454b1b2": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
    "company": "Galent",
    "first_seen": "2026-09-23",
    "location": "Dallas, TX",
@@ -151695,7 +151764,7 @@
   "gallup:e88a2d6208b4": {
    "checked_at": "2026-12-06",
    "company": "Gallup",
-   "employer_checked": "2026-12-03",
+   "employer_checked": "2026-12-10",
    "first_seen": "2026-11-17",
    "location": "Omaha, NE, USA",
    "posted_at": "2026-11-16",
@@ -151792,7 +151861,7 @@
    "url": "https://www.linkedin.com/jobs/view/4414083042"
   },
   "gamma:b6836595fe1d": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Gamma",
    "first_seen": "2026-10-04",
    "location": "San Francisco, CA",
@@ -152062,7 +152131,8 @@
    "url": "https://careers.garmin.com/jobs/20219?icims=1"
   },
   "garmin:681c1dadff68": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Garmin",
    "first_seen": "2026-09-26",
    "location": "Novi, MI",
@@ -152170,7 +152240,7 @@
    "url": "https://www.linkedin.com/jobs/view/4457538811"
   },
   "garmin:8e0a301fe2fb": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Garmin",
    "employer_url": "https://careers.garmin.com/jobs/19134?icims=1",
    "first_seen": "2026-10-04",
@@ -152291,7 +152361,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473078876"
   },
   "garmin:c944525f65a5": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Garmin",
    "first_seen": "2026-10-02",
    "location": "Tulsa, OK",
@@ -152444,7 +152514,7 @@
    "url": "https://www.linkedin.com/jobs/view/4462347625"
   },
   "garner-health:b1aefb86bed2": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Garner Health",
    "first_seen": "2026-10-03",
    "location": "New York, NY",
@@ -154516,7 +154586,8 @@
    "url": "https://careers-gdms.icims.com/jobs/74687/job?mobile=true&needsRedirect=false"
   },
   "general-dynamics-mission-systems:12a1247941c3": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "General Dynamics Mission Systems",
    "first_seen": "2026-09-30",
    "location": "Middletown, RI",
@@ -154998,7 +155069,8 @@
    "url": "https://www.linkedin.com/jobs/view/4480483595"
   },
   "general-dynamics-mission-systems:ebe9248a3249": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "General Dynamics Mission Systems",
    "employer_url": "https://careers-gdms.icims.com/jobs/74687/job?mobile=true&needsRedirect=false",
    "first_seen": "2026-10-02",
@@ -155443,7 +155515,7 @@
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Mountain-View-California-United-States-of-America/Entry-Level---AI-Machine-Learning-Researcher_JR-202621753"
   },
   "general-motors:1b9e8ba8192b": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "General Motors",
    "employer_checked": "2026-11-01",
    "employer_url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--ADAS-Software-Engineer--ADPT_JR-202621820",
@@ -156598,7 +156670,7 @@
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Milford-Michigan-United-States-of-America/Motorsports-Sports-Car-GT3-Controls-Integration---Systems-Engineer_JR-202622179"
   },
   "general-motors:c969f1edb6e4": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "General Motors",
    "employer_checked": "2026-11-01",
    "employer_url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--ADAS-Software-Engineer--ADPT_JR-202621820",
@@ -157458,7 +157530,8 @@
    "url": "https://www.linkedin.com/jobs/view/4486840457"
   },
   "getty:a575379e972c": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Getty",
    "first_seen": "2026-09-26",
    "location": "Los Angeles, CA",
@@ -157660,7 +157733,7 @@
    "url": "https://www.linkedin.com/jobs/view/4376158393"
   },
   "gigatec-engineering:9b3fc3865e76": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "GIGATEC Engineering",
    "first_seen": "2026-10-07",
    "location": "Annapolis Junction, MD",
@@ -160180,7 +160253,7 @@
    "url": "https://www.google.com/about/careers/applications/jobs/results/132867596763439814-machine-learning-engineer-aiml-expert-for-agents-and-trustgraph-google-ads"
   },
   "google:089fbb924784": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Google",
    "employer_url": "https://www.google.com/about/careers/applications/jobs/results/91436104816698054-software-engineering-intern-phd-summer-2026",
    "first_seen": "2026-10-06",
@@ -167347,7 +167420,7 @@
    "url": "https://www.linkedin.com/jobs/view/4466252006"
   },
   "graham-capital-management-l-p:e45690479050": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Graham Capital Management, L.P.",
    "first_seen": "2026-10-09",
    "location": "Norwalk, CT",
@@ -168638,7 +168711,7 @@
    "url": "https://www.linkedin.com/jobs/view/4463199193"
   },
   "guidepoint-security:2ecd82202228": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "GuidePoint Security",
    "first_seen": "2026-09-29",
    "location": "Washington, DC",
@@ -169155,7 +169228,7 @@
    "url": "https://jobs.ashbyhq.com/hadrian-automation/2b0423c6-947d-4226-8d23-90743bd5e63e/application?embed=true"
   },
   "hadrian:2136e9be9af5": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Hadrian",
    "employer_checked": "2026-11-01",
    "employer_url": "https://jobs.ashbyhq.com/hadrian-automation/af629fd3-1162-4a8c-bab6-0083bd7f20fc",
@@ -170181,7 +170254,7 @@
    "url": "https://www.linkedin.com/jobs/view/4476645620"
   },
   "harvard-graduate-school-of-education:7a516a61a216": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Harvard Graduate School of Education",
    "first_seen": "2026-10-01",
    "location": "Cambridge, MA",
@@ -170686,7 +170759,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473710466"
   },
   "havi:16edf3f162fc": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "HAVI",
    "first_seen": "2026-10-04",
    "location": "Chicago, IL",
@@ -170714,7 +170787,7 @@
    "url": "https://www.linkedin.com/jobs/view/4437824943"
   },
   "havi:fe14e1ea0d24": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "HAVI",
    "first_seen": "2026-10-06",
    "location": "Chicago, IL",
@@ -172704,7 +172777,7 @@
    "url": "https://www.linkedin.com/jobs/view/4416678909"
   },
   "hebbia:8ed1fec01bcd": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Hebbia",
    "first_seen": "2026-10-05",
    "location": "New York, NY",
@@ -172718,7 +172791,7 @@
    "url": "https://www.linkedin.com/jobs/view/4475883529"
   },
   "hebbia:ad9ba36f39f4": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Hebbia",
    "first_seen": "2026-10-02",
    "location": "San Francisco, CA",
@@ -172732,7 +172805,7 @@
    "url": "https://www.linkedin.com/jobs/view/4416696837"
   },
   "hebbia:b6442a8805ad": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Hebbia",
    "first_seen": "2026-10-01",
    "location": "New York, NY",
@@ -172860,7 +172933,7 @@
    "url": "https://www.linkedin.com/jobs/view/4479415485"
   },
   "helsing:061bf9e41e07": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Helsing",
    "first_seen": "2026-10-05",
    "location": "Washington, DC",
@@ -172902,7 +172975,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471673979"
   },
   "hendrickson:8aebcb8b1841": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Hendrickson",
    "first_seen": "2026-10-04",
    "location": "Canton, OH",
@@ -172916,7 +172989,7 @@
    "url": "https://www.linkedin.com/jobs/view/4475019864"
   },
   "hendrickson:9c4992bdc6be": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
    "company": "Hendrickson",
    "first_seen": "2026-09-26",
    "location": "Canton, OH",
@@ -172985,7 +173058,7 @@
    "url": "https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796/apply"
   },
   "hermeus:4c7eac9d4def": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Hermeus",
    "first_seen": "2026-09-30",
    "location": "Los Angeles, CA",
@@ -174086,7 +174159,8 @@
    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Spring-Texas-United-States-of-America/AI-Performance-Engineering-Intern_1213417"
   },
   "hewlett-packard-enterprise:a0bdbd303580": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Hewlett Packard Enterprise",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-06",
@@ -174834,7 +174908,7 @@
    "url": "https://www.linkedin.com/jobs/view/4455119758"
   },
   "higgsfield-ai:597e847e9b39": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Higgsfield AI",
    "first_seen": "2026-09-30",
    "location": "San Francisco, CA",
@@ -175256,7 +175330,7 @@
    "url": "https://jobs.ashbyhq.com/hipp/ea04e914-674c-4c05-b40a-7e8a035bad14/application?embed=true"
   },
   "hippocratic-ai:2a03fe82edcf": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Hippocratic AI",
    "first_seen": "2026-10-02",
    "location": "Menlo Park, CA",
@@ -176274,7 +176348,7 @@
   "honeywell-aerospace:bdc101494249": {
    "checked_at": "2026-12-06",
    "company": "Honeywell Aerospace",
-   "employer_checked": "2026-12-03",
+   "employer_checked": "2026-12-10",
    "first_seen": "2026-11-11",
    "location": "Phoenix, AZ, USA",
    "posted_at": "2026-11-10",
@@ -177464,7 +177538,8 @@
    "url": "https://www.linkedin.com/jobs/view/4470035196"
   },
   "htc-global-services:6cbdfff4709b": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "HTC Global Services",
    "first_seen": "2026-10-09",
    "location": "Dearborn, MI, USA",
@@ -179175,7 +179250,7 @@
    "url": "https://www.linkedin.com/jobs/view/4468931401"
   },
   "ibm:1cb5f756a3ba": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "IBM",
    "first_seen": "2026-09-27",
    "location": "University Park, TX",
@@ -179378,7 +179453,8 @@
    "url": "https://www.linkedin.com/jobs/view/4450469777"
   },
   "ibm:30b0247d6c17": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "IBM",
    "first_seen": "2026-10-01",
    "location": "Cambridge, MA",
@@ -179479,7 +179555,7 @@
    "url": "https://www.linkedin.com/jobs/view/4460763317"
   },
   "ibm:41c1a47d35bc": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "IBM",
    "first_seen": "2026-10-05",
    "location": "Albany, NY",
@@ -179668,7 +179744,7 @@
    "url": "https://www.linkedin.com/jobs/view/4482205527"
   },
   "ibm:59a2e1ab5308": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "IBM",
    "first_seen": "2026-10-06",
    "location": "Rochester, MN",
@@ -180266,7 +180342,7 @@
    "url": "https://www.linkedin.com/jobs/view/4450461767"
   },
   "ibm:a6fbca6274ae": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "IBM",
    "first_seen": "2026-09-24",
    "location": "San Jose, CA",
@@ -180904,7 +180980,7 @@
    "url": "https://www.linkedin.com/jobs/view/4470663019"
   },
   "ice:18904f122b23": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "ICE",
    "first_seen": "2026-10-01",
    "location": "Atlanta, GA",
@@ -181154,7 +181230,7 @@
    "url": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Data-Scientist---Remote-USA_R2603453"
   },
   "icf-next:0733744ae5f5": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "ICF Next",
    "first_seen": "2026-10-07",
    "location": "Reston, VA",
@@ -181213,7 +181289,7 @@
    "url": "https://www.linkedin.com/jobs/view/4483230874"
   },
   "icf:3d19471f8a27": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "ICF",
    "first_seen": "2026-10-06",
    "location": "Reston, VA",
@@ -181946,7 +182022,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471357060"
   },
   "iehp:5b76c5afda46": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "IEHP",
    "first_seen": "2026-10-06",
    "location": "Rancho Cucamonga, CA",
@@ -182064,7 +182140,8 @@
    "url": "https://www.linkedin.com/jobs/view/4410326052"
   },
   "igen:4ab5496509df": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "IGEN",
    "first_seen": "2026-09-23",
    "location": "Appleton, WI",
@@ -182664,7 +182741,7 @@
    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907430101"
   },
   "immunitybio-inc:604141b16c22": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "ImmunityBio, Inc.",
    "first_seen": "2026-09-30",
    "location": "El Segundo, CA",
@@ -183178,7 +183255,8 @@
    "url": "https://www.linkedin.com/jobs/view/4474998375"
   },
   "infinite-computer-solutions:16d3577e5ce5": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Infinite Computer Solutions",
    "first_seen": "2026-09-30",
    "location": "Indiana, United States",
@@ -184147,7 +184225,7 @@
    "url": "https://www.linkedin.com/jobs/view/4485209162"
   },
   "insulet-corporation:3b21dab30e68": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Insulet Corporation",
    "first_seen": "2026-09-30",
    "location": "Acton, MA",
@@ -186195,7 +186273,7 @@
    "url": "https://careers.international.com/jobs/60456?icims=1&lang=en-us"
   },
   "international:fa87e8271e76": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "International",
    "first_seen": "2026-10-01",
    "location": "Lisle, IL",
@@ -186339,7 +186417,7 @@
    "url": "https://www.linkedin.com/jobs/view/4467727046"
   },
   "intuit:60995d9260af": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Intuit",
    "first_seen": "2026-10-06",
    "location": "Atlanta, GA",
@@ -186525,7 +186603,7 @@
    "url": "https://www.linkedin.com/jobs/view/4490132081"
   },
   "intuitive-machines:74e21b0c4908": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Intuitive Machines",
    "first_seen": "2026-10-04",
    "location": "San Jose, CA",
@@ -187382,7 +187460,7 @@
    "url": "https://www.linkedin.com/jobs/view/4469778109"
   },
   "itradenetwork-inc:83a2a4a4beb2": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-10",
    "company": "iTradeNetwork, Inc.",
    "first_seen": "2026-09-27",
    "location": "",
@@ -188248,7 +188326,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471562394"
   },
   "jefferson-health:de52787600f6": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
    "company": "Jefferson Health",
    "first_seen": "2026-09-27",
    "location": "Fort Washington, PA",
@@ -190969,7 +191047,7 @@
    "url": "https://www.linkedin.com/jobs/view/4480499383"
   },
   "john-deere:1acd3088754b": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "John Deere",
    "first_seen": "2026-09-30",
    "location": "Dubuque, IA",
@@ -190999,7 +191077,8 @@
    "url": "https://www.linkedin.com/jobs/view/4467130152"
   },
   "john-deere:81f47a922776": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "John Deere",
    "first_seen": "2026-09-30",
    "location": "Moline, IL",
@@ -199007,7 +199086,8 @@
    "url": "https://www.linkedin.com/jobs/view/4471170947"
   },
   "jpmorganchase:1b30c85cd636": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "JPMorganChase",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-07",
@@ -199082,7 +199162,7 @@
    "url": "https://www.linkedin.com/jobs/view/4476316485"
   },
   "jpmorganchase:248d4bb92389": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "JPMorganChase",
    "employer_checked": "2026-11-02",
    "first_seen": "2026-10-03",
@@ -199649,7 +199729,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471880231"
   },
   "jpmorganchase:7c4472d80d2c": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "JPMorganChase",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-06",
@@ -199802,7 +199882,7 @@
    "url": "https://www.linkedin.com/jobs/view/4461593873"
   },
   "jpmorganchase:99718fa800f5": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "JPMorganChase",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-05",
@@ -199891,7 +199971,8 @@
    "url": "https://www.linkedin.com/jobs/view/4477806745"
   },
   "jpmorganchase:a87bbd326cf6": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "JPMorganChase",
    "first_seen": "2026-10-02",
    "location": "Jersey City, NJ",
@@ -200231,7 +200312,7 @@
    "url": "https://www.linkedin.com/jobs/view/4455717096"
   },
   "jpmorganchase:d0857c583b87": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "JPMorganChase",
    "employer_checked": "2026-11-02",
    "first_seen": "2026-10-03",
@@ -200309,7 +200390,7 @@
   "jpmorganchase:d7d6527583b4": {
    "checked_at": "2026-12-07",
    "company": "JPMorganChase",
-   "employer_checked": "2026-12-03",
+   "employer_checked": "2026-12-10",
    "first_seen": "2026-11-17",
    "location": "Tampa, FL, USA",
    "posted_at": "2026-11-17",
@@ -200506,7 +200587,7 @@
    "url": "https://www.linkedin.com/jobs/view/4469722194"
   },
   "jpmorganchase:ecfdd8c24f0e": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "JPMorganChase",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-07",
@@ -200554,7 +200635,7 @@
   "jpmorganchase:f5409926fba0": {
    "checked_at": "2026-12-05",
    "company": "JPMorganChase",
-   "employer_checked": "2026-12-03",
+   "employer_checked": "2026-12-10",
    "first_seen": "2026-11-10",
    "location": "Jersey City, NJ, USA",
    "posted_at": "2026-11-10",
@@ -200645,7 +200726,7 @@
   "jpmorganchase:ff736a2a4a6f": {
    "checked_at": "2026-12-06",
    "company": "JPMorganChase",
-   "employer_checked": "2026-12-03",
+   "employer_checked": "2026-12-10",
    "first_seen": "2026-11-17",
    "location": "Chicago, IL, USA",
    "posted_at": "2026-11-17",
@@ -200686,7 +200767,8 @@
    "url": "https://www.linkedin.com/jobs/view/4479252528"
   },
   "judi-health:0ccf365b6e2e": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Judi Health",
    "first_seen": "2026-10-03",
    "location": "New York, NY",
@@ -201338,7 +201420,7 @@
    "url": "https://www.linkedin.com/jobs/view/4480815834"
   },
   "kda-consulting-inc:3a44b51c8139": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "KDA CONSULTING INC",
    "first_seen": "2026-10-04",
    "location": "Chantilly, VA",
@@ -201722,7 +201804,7 @@
    "url": "https://jobs.keysight.com/jobs/54165?icims=1"
   },
   "keysight-technologies:43b3617119f7": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Keysight Technologies",
    "first_seen": "2026-10-06",
    "location": "Santa Rosa, CA",
@@ -201779,7 +201861,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473697809"
   },
   "keysight-technologies:714fb0f1bc48": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Keysight Technologies",
    "first_seen": "2026-10-01",
    "location": "Calabasas, CA",
@@ -201809,7 +201891,7 @@
    "url": "https://www.linkedin.com/jobs/view/4468947368"
   },
   "keysight-technologies:8b0faa75f25d": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Keysight Technologies",
    "first_seen": "2026-09-30",
    "location": "Calabasas, CA",
@@ -202098,7 +202180,7 @@
    "url": "https://www.linkedin.com/jobs/view/4444744534"
   },
   "kforce-inc:ed5094cf606e": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Kforce Inc",
    "first_seen": "2026-10-03",
    "location": "Fort Lauderdale, FL",
@@ -202112,7 +202194,7 @@
    "url": "https://www.linkedin.com/jobs/view/4361252412"
   },
   "kforce-inc:f7fd84e30b61": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Kforce Inc",
    "first_seen": "2026-10-02",
    "location": "Fort Lauderdale, FL",
@@ -203071,7 +203153,8 @@
    "url": "https://www.linkedin.com/jobs/view/4467122524"
   },
   "knightwerx:e3011bd06f29": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Knightwerx",
    "first_seen": "2026-10-01",
    "location": "Scottsdale, AZ",
@@ -203116,7 +203199,7 @@
    "url": "https://www.linkedin.com/jobs/view/4485411944"
   },
   "knowbe4:432f651c98a5": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "KnowBe4",
    "first_seen": "2026-10-01",
    "location": "",
@@ -204102,7 +204185,8 @@
    "url": "https://www.linkedin.com/jobs/view/4473232956"
   },
   "l3harris-technologies:9ba839731cd4": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "L3Harris Technologies",
    "first_seen": "2026-10-01",
    "location": "Carlsbad, CA",
@@ -205716,7 +205800,7 @@
    "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6603"
   },
   "lazer-logistics:ebcd5d7a73cc": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Lazer Logistics",
    "first_seen": "2026-09-30",
    "location": "Alpharetta, GA",
@@ -205918,7 +206002,7 @@
    "url": "https://www.linkedin.com/jobs/view/4475248640"
   },
   "leidos:0047aa030625": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Leidos",
    "employer_checked": "2026-11-02",
    "first_seen": "2026-10-03",
@@ -206739,7 +206823,7 @@
    "url": "https://www.linkedin.com/jobs/view/4468936523"
   },
   "leidos:e33525cc78ad": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Leidos",
    "employer_checked": "2026-11-01",
    "employer_url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Bethesda-MD/DevOps-Software-Engineer---TS-SCI-Cleared_R-00193863",
@@ -207107,7 +207191,7 @@
    "url": "https://www.linkedin.com/jobs/view/4484157429"
   },
   "lenovo:6001ce596760": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Lenovo",
    "first_seen": "2026-10-02",
    "location": "North Carolina, United States",
@@ -208124,7 +208208,7 @@
    "url": "https://boards.greenhouse.io/lightmatter/jobs/5474690008"
   },
   "lightning-ai:69173bd0c023": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
    "company": "Lightning AI",
    "first_seen": "2026-09-27",
    "location": "Seattle, WA",
@@ -208214,7 +208298,8 @@
    "url": "https://www.linkedin.com/jobs/view/4464639739"
   },
   "lilt-ai:985bf3fd4dd7": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "LILT AI",
    "first_seen": "2026-10-04",
    "location": "Greater Indianapolis",
@@ -208288,7 +208373,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471464597"
   },
   "lincoln-financial:0e0a442a067a": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Lincoln Financial",
    "first_seen": "2026-10-09",
    "location": "Radnor, PA",
@@ -210452,7 +210537,7 @@
    "url": "https://www.linkedin.com/jobs/view/4456175830"
   },
   "longbridge-singapore:dc44185b6eae": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Longbridge Singapore",
    "first_seen": "2026-10-01",
    "location": "Dallas, TX",
@@ -210570,7 +210655,7 @@
    "url": "https://www.linkedin.com/jobs/view/4425193327"
   },
   "los-alamos-national-laboratory:ad421d61c6f7": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Los Alamos National Laboratory",
    "first_seen": "2026-10-02",
    "location": "Los Alamos, NM",
@@ -210733,7 +210818,7 @@
    "url": "https://www.linkedin.com/jobs/view/4462773341"
   },
   "lowe-s-companies-inc:bceff5ec8572": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Lowe's Companies, Inc.",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-06",
@@ -211086,7 +211171,7 @@
    "url": "https://www.linkedin.com/jobs/view/4449145374"
   },
   "lseg:e71cd6409f20": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "LSEG",
    "first_seen": "2026-10-02",
    "location": "St Louis, MO",
@@ -211607,7 +211692,7 @@
    "url": "https://www.linkedin.com/jobs/view/4470186634"
   },
   "lutron-electronics:abc43d975b78": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Lutron Electronics",
    "first_seen": "2026-10-04",
    "location": "Philadelphia, PA",
@@ -211806,7 +211891,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8716222002?gh_jid=8716222002"
   },
   "lyft:98e2478b76a3": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Lyft",
    "employer_url": "https://app.careerpuck.com/job-board/lyft/job/8767726002?gh_jid=8767726002",
    "first_seen": "2026-10-03",
@@ -212198,7 +212283,7 @@
    "url": "https://www.linkedin.com/jobs/view/4489590014"
   },
   "m3-usa:0c5537c1bcae": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "M3 USA",
    "first_seen": "2026-10-01",
    "location": "",
@@ -212214,7 +212299,7 @@
    "workplace": "Remote"
   },
   "m3-usa:31ebc06629eb": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "M3 USA",
    "first_seen": "2026-10-01",
    "location": "Fort Washington, PA",
@@ -212245,7 +212330,7 @@
    "workplace": "Remote"
   },
   "mach-industries:0280cf3986d0": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Mach Industries",
    "first_seen": "2026-10-02",
    "location": "Huntington Beach, CA",
@@ -212373,7 +212458,7 @@
    "url": "https://www.linkedin.com/jobs/view/4475326194"
   },
   "mach9:442786fa2357": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Mach9",
    "first_seen": "2026-10-01",
    "location": "San Francisco, CA",
@@ -212757,7 +212842,8 @@
    "url": "https://www.linkedin.com/jobs/view/4470844122"
   },
   "manatt-phelps-phillips-llp:986a946c2a5d": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Manatt, Phelps & Phillips, LLP",
    "first_seen": "2026-10-01",
    "location": "New York, United States",
@@ -212772,7 +212858,7 @@
    "url": "https://www.linkedin.com/jobs/view/4455333028"
   },
   "mandolin:15cb6af1f423": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
    "company": "Mandolin",
    "first_seen": "2026-09-26",
    "location": "San Francisco, CA",
@@ -212918,7 +213004,8 @@
    "url": "https://www.linkedin.com/jobs/view/4431213429"
   },
   "mantech:63d6caeb3f1b": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "MANTECH",
    "employer_url": "https://mantech.avature.net/en_US/careers/JobDetail/67115",
    "first_seen": "2026-10-07",
@@ -214472,7 +214559,7 @@
    "workplace": "Remote"
   },
   "material-bank:47e5b7a880d1": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Material Bank®",
    "first_seen": "2026-10-07",
    "location": "United States",
@@ -216291,7 +216378,7 @@
    "url": "https://www.linkedin.com/jobs/view/4354971289"
   },
   "medpace:5ac75c70a057": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Medpace",
    "first_seen": "2026-09-29",
    "location": "Cincinnati, OH",
@@ -217216,7 +217303,8 @@
    "url": "https://www.linkedin.com/jobs/view/4483078957"
   },
   "meriplex:804ea14e4382": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Meriplex",
    "first_seen": "2026-10-05",
    "location": "Cook County, IL",
@@ -217230,7 +217318,8 @@
    "url": "https://www.linkedin.com/jobs/view/4475896173"
   },
   "meriplex:ce872d3e0c38": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Meriplex",
    "first_seen": "2026-10-06",
    "location": "Wayne, PA",
@@ -217587,7 +217676,7 @@
    "url": "https://www.linkedin.com/jobs/view/4470177444"
   },
   "meta:5ced43a504ce": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Meta",
    "first_seen": "2026-10-01",
    "location": "Albuquerque, NM",
@@ -217771,7 +217860,7 @@
    "url": "https://www.linkedin.com/jobs/view/4468989649"
   },
   "meta:88cf8b2ea56d": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Meta",
    "first_seen": "2026-10-01",
    "location": "Montgomery, AL",
@@ -217902,7 +217991,7 @@
    "url": "https://www.linkedin.com/jobs/view/4470179239"
   },
   "meta:ab5ac2e8d1f5": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Meta",
    "first_seen": "2026-10-01",
    "location": "Tulsa, OK",
@@ -217961,7 +218050,7 @@
    "url": "https://www.linkedin.com/jobs/view/4470180185"
   },
   "meta:c55a3a82fd72": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Meta",
    "first_seen": "2026-10-01",
    "location": "Bowling Green, OH",
@@ -218005,7 +218094,7 @@
    "url": "https://www.linkedin.com/jobs/view/4470180186"
   },
   "meta:e5e6721b0533": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Meta",
    "first_seen": "2026-10-09",
    "location": "Bellevue, WA",
@@ -218047,7 +218136,7 @@
    "url": "https://www.linkedin.com/jobs/view/4468593950"
   },
   "meta:fe92636c6bfb": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Meta",
    "first_seen": "2026-09-30",
    "location": "New York, NY",
@@ -218062,7 +218151,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471739687"
   },
   "metantz:bdf92f5b7d72": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "MetAntz",
    "first_seen": "2026-09-30",
    "location": "San Francisco, CA",
@@ -218225,7 +218314,7 @@
    "url": "https://www.linkedin.com/jobs/view/4415964654"
   },
   "metropolitan-transportation-authority:79e0d4a1621e": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Metropolitan Transportation Authority",
    "first_seen": "2026-09-30",
    "location": "New York, NY",
@@ -218314,7 +218403,7 @@
    "url": "https://www.linkedin.com/jobs/view/4481648391"
   },
   "metropolitan-transportation-authority:9f49a4dd41da": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
    "company": "Metropolitan Transportation Authority",
    "first_seen": "2026-09-27",
    "location": "New York, NY",
@@ -221328,7 +221417,7 @@
    "workplace": "On-site"
   },
   "microsoft:e2351bbcf3f2": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Microsoft",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-05",
@@ -222632,7 +222721,7 @@
    "url": "https://www.linkedin.com/jobs/view/4437936157"
   },
   "mission-technologies-a-division-of-hii:9e66cf5c8a08": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Mission Technologies, a division of HII",
    "first_seen": "2026-09-30",
    "location": "Columbia, MD",
@@ -222750,7 +222839,7 @@
    "url": "https://www.linkedin.com/jobs/view/4470737374"
   },
   "mission-technologies-a-division-of-hii:f38f51f00400": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Mission Technologies, a division of HII",
    "first_seen": "2026-09-27",
    "location": "Fort Meade, MD",
@@ -222794,7 +222883,7 @@
    "url": "https://www.linkedin.com/jobs/view/4368060613"
   },
   "mission-technologies-a-division-of-hii:fb3c29b870a6": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Mission Technologies, a division of HII",
    "first_seen": "2026-10-01",
    "location": "Pocasset, MA",
@@ -223100,7 +223189,8 @@
    "url": "https://www.linkedin.com/jobs/view/4480190023"
   },
   "mitre:7749ba5bb663": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "MITRE",
    "first_seen": "2026-09-29",
    "location": "McLean, VA",
@@ -223144,7 +223234,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471859177"
   },
   "mitre:8fcb5b769973": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-10",
    "company": "MITRE",
    "first_seen": "2026-09-25",
    "location": "Bedford, MA",
@@ -223217,7 +223307,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472053356"
   },
   "mitre:b418e8e76e38": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "MITRE",
    "first_seen": "2026-09-30",
    "location": "McLean, VA",
@@ -223319,7 +223409,7 @@
    "url": "https://www.linkedin.com/jobs/view/4491003244"
   },
   "mizuho:1d01946280c5": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Mizuho",
    "first_seen": "2026-10-04",
    "location": "New York, NY",
@@ -223418,7 +223508,7 @@
    "url": "https://www.linkedin.com/jobs/view/4488426518"
   },
   "mod-op:908dda294141": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Mod Op",
    "first_seen": "2026-09-30",
    "location": "Dallas, TX",
@@ -223860,7 +223950,7 @@
    "url": "https://www.linkedin.com/jobs/view/4380393957"
   },
   "monarch-recruiters:9de9cdb92d17": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Monarch Recruiters",
    "first_seen": "2026-09-30",
    "location": "",
@@ -225019,7 +225109,7 @@
    "url": "https://www.linkedin.com/jobs/view/4462092530"
   },
   "motion:58ee03eb3f1f": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Motion",
    "first_seen": "2026-10-02",
    "location": "Birmingham, AL",
@@ -225089,7 +225179,7 @@
    "url": "https://www.linkedin.com/jobs/view/4462426948"
   },
   "motional:a67802abec1c": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Motional",
    "first_seen": "2026-10-07",
    "location": "Boston, MA",
@@ -225239,7 +225329,7 @@
    "url": "https://www.linkedin.com/jobs/view/4447562962"
   },
   "motorola-solutions:635431168ee4": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Motorola Solutions",
    "first_seen": "2026-09-30",
    "location": "Chicago, IL",
@@ -225377,7 +225467,7 @@
    "url": "https://www.linkedin.com/jobs/view/4490046076"
   },
   "motorola-solutions:c1fe8bf403c3": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Motorola Solutions",
    "employer_checked": "2026-11-02",
    "employer_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125",
@@ -225393,7 +225483,7 @@
    "url": "https://www.linkedin.com/jobs/view/4466378196"
   },
   "motorola-solutions:c7e2aa24ea51": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Motorola Solutions",
    "employer_checked": "2026-11-02",
    "employer_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Plantation-FL/Android-Software-Engineer_R62561",
@@ -226121,7 +226211,7 @@
    "url": "https://www.linkedin.com/jobs/view/4478927863"
   },
   "myeyedr:b3d0d4f827a6": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "MyEyeDr.",
    "first_seen": "2026-10-01",
    "location": "Vienna, VA",
@@ -227045,7 +227135,7 @@
    "url": "https://www.linkedin.com/jobs/view/4489258729"
   },
   "navy-federal-credit-union:085bb251922c": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Navy Federal Credit Union",
    "first_seen": "2026-10-01",
    "location": "Vienna, VA",
@@ -227090,7 +227180,8 @@
    "url": "https://www.linkedin.com/jobs/view/4472234454"
   },
   "navy-federal-credit-union:787c9b2282a8": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Navy Federal Credit Union",
    "first_seen": "2026-09-24",
    "location": "Vienna, VA",
@@ -227135,7 +227226,8 @@
    "url": "https://www.linkedin.com/jobs/view/4471112174"
   },
   "navy-federal-credit-union:cc50e18b6998": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Navy Federal Credit Union",
    "first_seen": "2026-10-04",
    "location": "Vienna, VA",
@@ -227745,7 +227837,7 @@
    "url": "https://jobs.lever.co/neighbor/b5f73774-1d5a-4edc-a184-d1734731cd9c/apply"
   },
   "neighborly:f23acaaa96cc": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Neighborly®",
    "first_seen": "2026-10-05",
    "location": "Dallas-Fort Worth Metroplex",
@@ -228628,7 +228720,7 @@
    "workplace": "On-site"
   },
   "netflix:f06c4ff5e2a3": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Netflix",
    "employer_checked": "2026-11-02",
    "employer_url": "https://explore.jobs.netflix.net/careers/job/790298021186",
@@ -229597,7 +229689,7 @@
    "url": "https://www.linkedin.com/jobs/view/4462353620"
   },
   "neuralink:8ca805cb1ce6": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Neuralink",
    "first_seen": "2026-09-29",
    "location": "South San Francisco, CA",
@@ -229640,7 +229732,8 @@
    "url": "https://www.linkedin.com/jobs/view/4416599132"
   },
   "neuralink:a05057b479fa": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Neuralink",
    "first_seen": "2026-10-01",
    "location": "South San Francisco, CA",
@@ -229769,7 +229862,7 @@
    "url": "https://www.linkedin.com/jobs/view/4454401667"
   },
   "neuralink:cd90ae040b2b": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Neuralink",
    "first_seen": "2026-09-28",
    "location": "South San Francisco, CA",
@@ -229783,7 +229876,7 @@
    "url": "https://www.linkedin.com/jobs/view/4416595142"
   },
   "neuralink:d769e54e86e7": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
    "company": "Neuralink",
    "first_seen": "2026-09-28",
    "location": "South San Francisco, CA",
@@ -230195,7 +230288,7 @@
    "url": "https://www.linkedin.com/jobs/view/4479627161"
   },
   "newrez:529d5d33edcd": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Newrez",
    "first_seen": "2026-09-30",
    "location": "Coppell, TX",
@@ -230366,7 +230459,7 @@
    "url": "https://www.linkedin.com/jobs/view/4470736480"
   },
   "nextdoor:fea3999d1d1d": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Nextdoor",
    "first_seen": "2026-10-05",
    "location": "United States",
@@ -230380,7 +230473,7 @@
    "url": "https://www.linkedin.com/jobs/view/3935388297"
   },
   "nexteer-automotive:e52ffb578371": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Nexteer Automotive",
    "first_seen": "2026-10-01",
    "location": "Saginaw, MI",
@@ -232357,7 +232450,7 @@
    "url": "https://www.linkedin.com/jobs/view/4470319681"
   },
   "nordis-technologies:cbb86ccac77c": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Nordis Technologies",
    "first_seen": "2026-10-07",
    "location": "Coral Springs, FL",
@@ -232523,7 +232616,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473961242"
   },
   "northbeam:832627fda5c2": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
    "company": "Northbeam",
    "first_seen": "2026-09-23",
    "location": "San Francisco, CA",
@@ -232730,7 +232823,7 @@
    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Azusa/XMLNAME-2027-Software-Engineer-Intern---Azusa-CA_R10257903"
   },
   "northrop-grumman:12318fd52de5": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Northrop Grumman",
    "first_seen": "2026-09-30",
    "location": "Linthicum Heights, MD",
@@ -233138,7 +233231,7 @@
    "url": "https://www.linkedin.com/jobs/view/4454866251"
   },
   "northrop-grumman:49df40894627": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Northrop Grumman",
    "first_seen": "2026-09-30",
    "location": "Dulles Town Center, VA",
@@ -233273,7 +233366,7 @@
    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-North-Carolina-Morrisville/XMLNAME-2027-Software-Engineer-Intern---Morrisville-NC_R10253768"
   },
   "northrop-grumman:57baa2163d94": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Northrop Grumman",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-07",
@@ -233416,7 +233509,7 @@
    "url": "https://www.linkedin.com/jobs/view/4477630486"
   },
   "northrop-grumman:6cb976ce53b7": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Northrop Grumman",
    "first_seen": "2026-09-30",
    "location": "Fairfax, VA",
@@ -233471,7 +233564,7 @@
    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Colorado-Springs/XMLNAME-2027-Software-Engineering-Intern---Colorado-Springs_R10257803"
   },
   "northrop-grumman:7368e4aa7208": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Northrop Grumman",
    "first_seen": "2026-09-30",
    "location": "Redondo Beach, CA",
@@ -234304,7 +234397,7 @@
    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Software-Engineering-Intern---Colorado-Springs-CO_R10254007"
   },
   "northrop-grumman:f4a8c7f121df": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Northrop Grumman",
    "first_seen": "2026-09-30",
    "location": "Gilbert, AZ",
@@ -235724,7 +235817,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471238919"
   },
   "ntt-data-inc:52dc0e3b16ee": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "NTT DATA, Inc.",
    "first_seen": "2026-10-02",
    "location": "Texas, United States",
@@ -235901,7 +235994,7 @@
    "url": "https://www.linkedin.com/jobs/view/4476382050"
   },
   "numeral:eb76fc82d63f": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Numeral",
    "first_seen": "2026-10-09",
    "location": "San Francisco, CA",
@@ -237460,7 +237553,7 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--ML-Performance_JR2028979"
   },
   "nvidia:4e3448338933": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "NVIDIA",
    "employer_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Intellectual-Property-Security-Engineer_JR2021915",
    "first_seen": "2026-10-04",
@@ -237559,7 +237652,7 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1"
   },
   "nvidia:5705ae747daf": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "NVIDIA",
    "employer_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495",
    "first_seen": "2026-10-01",
@@ -237979,7 +238072,7 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-TX-Austin/System-Software-Engineer--Profiler---GPU_JR2011622"
   },
   "nvidia:852b96dbd893": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "NVIDIA",
    "employer_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Security-Engineer--GPU-Kernel-Driver_JR2026525",
    "first_seen": "2026-09-30",
@@ -238579,7 +238672,7 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Evaluation-and-ML-Systems-Engineer--AI-Safety-and-Security-Engineering_JR2021888"
   },
   "nvidia:bf86e69d625b": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "NVIDIA",
    "employer_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492",
    "first_seen": "2026-10-04",
@@ -239029,7 +239122,8 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---Trusted-Firmware_JR2023340"
   },
   "nvidia:ea53a903042c": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "NVIDIA",
    "first_seen": "2026-09-28",
    "location": "Austin, TX",
@@ -239302,7 +239396,7 @@
    "url": "https://www.linkedin.com/jobs/view/4475123999"
   },
   "nvr-inc:d8fed32d8905": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "NVR, Inc.",
    "first_seen": "2026-10-05",
    "location": "Reston, VA",
@@ -240230,7 +240324,7 @@
    "url": "https://www.linkedin.com/jobs/view/4469649050"
   },
   "omni:250a74098c09": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Omni",
    "first_seen": "2026-10-01",
    "location": "San Francisco, CA",
@@ -240244,7 +240338,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473707983"
   },
   "omni:2b0413fd37d0": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Omni",
    "first_seen": "2026-10-05",
    "location": "Seattle, WA",
@@ -240258,7 +240352,7 @@
    "url": "https://www.linkedin.com/jobs/view/4474250385"
   },
   "omni:3f5d92ecbb8c": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Omni",
    "first_seen": "2026-09-30",
    "location": "Seattle, WA",
@@ -240300,7 +240394,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473711931"
   },
   "omnissa:f97332135ee5": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Omnissa",
    "first_seen": "2026-09-29",
    "location": "Atlanta, GA",
@@ -240829,7 +240923,8 @@
    "url": "https://www.linkedin.com/jobs/view/4455541108"
   },
   "op-recruiting:d67c9f95c8ab": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "OP Recruiting",
    "first_seen": "2026-10-03",
    "location": "Chicago, IL",
@@ -241452,7 +241547,7 @@
    "url": "https://jobs.ashbyhq.com/openai/770d5c3f-4e72-4b49-aec4-d444e8ad7a64"
   },
   "openai:19c0b975e94c": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "OpenAI",
    "employer_url": "https://jobs.ashbyhq.com/openai/b6a86e39-8059-4ccf-8d33-1bf5bd92fa86",
    "first_seen": "2026-10-02",
@@ -244919,7 +245014,7 @@
    "workplace": "Hybrid"
   },
   "openai:a8ecb6c0b657": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "OpenAI",
    "employer_url": "https://jobs.ashbyhq.com/openai/b6a86e39-8059-4ccf-8d33-1bf5bd92fa86",
    "first_seen": "2026-10-02",
@@ -247143,7 +247238,7 @@
    "workplace": "On-site"
   },
   "openeye:bf35a94a53b8": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "OpenEye",
    "first_seen": "2026-10-02",
    "location": "Liberty Lake, WA",
@@ -249359,7 +249454,7 @@
    "url": "https://www.linkedin.com/jobs/view/4426451001"
   },
   "overland-ai:18326a9fc6d2": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Overland AI",
    "first_seen": "2026-10-09",
    "location": "Seattle, WA",
@@ -249533,7 +249628,7 @@
    "url": "https://www.linkedin.com/jobs/view/4475043055"
   },
   "pacific-defense:31fb3fe1729c": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Pacific Defense",
    "first_seen": "2026-10-01",
    "location": "Fairfax, VA",
@@ -252391,7 +252486,7 @@
    "url": "https://www.linkedin.com/jobs/view/4408503712"
   },
   "paramount:25bb2fe4829e": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Paramount",
    "first_seen": "2026-10-04",
    "location": "New York, NY",
@@ -252433,7 +252528,7 @@
    "url": "https://www.linkedin.com/jobs/view/4418056712"
   },
   "paramount:77dc419fa487": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Paramount",
    "first_seen": "2026-10-04",
    "location": "New York, NY",
@@ -252811,7 +252906,7 @@
    "url": "https://www.linkedin.com/jobs/view/4476108019"
   },
   "parsons-corporation:b015b989a4b7": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Parsons Corporation",
    "first_seen": "2026-09-29",
    "location": "Annapolis Junction, MD",
@@ -252873,7 +252968,8 @@
    "url": "https://www.linkedin.com/jobs/view/4482718859"
   },
   "parsons-corporation:e8cd5390e004": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Parsons Corporation",
    "first_seen": "2026-10-01",
    "location": "Arlington, VA",
@@ -253302,7 +253398,7 @@
    "url": "https://www.linkedin.com/jobs/view/4480295835"
   },
   "patreon:e57bc95e24cc": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Patreon",
    "first_seen": "2026-09-30",
    "location": "San Francisco, CA",
@@ -253601,7 +253697,7 @@
    "url": "https://paypal.eightfold.ai/careers/job/274922982821"
   },
   "paypal:5a8ead37e357": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "PayPal",
    "first_seen": "2026-10-07",
    "location": "Chicago, IL",
@@ -254188,7 +254284,8 @@
    "url": "https://www.linkedin.com/jobs/view/4484005367"
   },
   "people-technology-processes-llc:f5c6be61ea1f": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "People, Technology & Processes, LLC",
    "first_seen": "2026-09-30",
    "location": "Aberdeen Proving Ground, MD",
@@ -254306,7 +254403,7 @@
    "url": "https://www.linkedin.com/jobs/view/4465110248"
   },
   "peraton-labs:f9967e6efa2d": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Peraton Labs",
    "first_seen": "2026-10-02",
    "location": "College Park, MD",
@@ -254364,7 +254461,7 @@
    "url": "https://www.linkedin.com/jobs/view/4460036764"
   },
   "peraton:19f88ff7350c": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Peraton",
    "first_seen": "2026-09-29",
    "location": "Utah, United States",
@@ -254407,7 +254504,8 @@
    "url": "https://www.linkedin.com/jobs/view/4475993251"
   },
   "peraton:1d4e4a1f59bb": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Peraton",
    "first_seen": "2026-10-03",
    "location": "Laurel, MD",
@@ -254575,7 +254673,7 @@
    "url": "https://www.linkedin.com/jobs/view/4463895937"
   },
   "peraton:40b96ee8398f": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Peraton",
    "first_seen": "2026-09-29",
    "location": "Laurel, MD",
@@ -254675,7 +254773,8 @@
    "url": "https://www.linkedin.com/jobs/view/4449131793"
   },
   "peraton:4cd2ae77f6fa": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Peraton",
    "first_seen": "2026-09-29",
    "location": "Annapolis Junction, MD",
@@ -254948,7 +255047,7 @@
    "url": "https://www.linkedin.com/jobs/view/4479662959"
   },
   "peraton:accc6cb16f1f": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Peraton",
    "first_seen": "2026-10-06",
    "location": "Herndon, VA",
@@ -254962,7 +255061,8 @@
    "url": "https://www.linkedin.com/jobs/view/4389304766"
   },
   "peraton:aea295b37bf5": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Peraton",
    "first_seen": "2026-09-30",
    "location": "Annapolis Junction, MD",
@@ -255232,7 +255332,7 @@
    "url": "https://www.linkedin.com/jobs/view/4489840700"
   },
   "peraton:fc5cfdccacfe": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Peraton",
    "first_seen": "2026-09-30",
    "location": "Beltsville, MD",
@@ -255343,7 +255443,8 @@
    "url": "https://www.linkedin.com/jobs/view/4472489866"
   },
   "peregrine-advisors:4282d6869bdb": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Peregrine Advisors",
    "first_seen": "2026-10-09",
    "location": "Washington, DC",
@@ -257405,7 +257506,7 @@
    "url": "https://www.linkedin.com/jobs/view/4479590823"
   },
   "picnic:479bec0d21bb": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Picnic",
    "first_seen": "2026-10-01",
    "location": "New York, NY",
@@ -257591,7 +257692,7 @@
    "url": "https://www.linkedin.com/jobs/view/4474369331"
   },
   "pinterest:29504b5272b7": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Pinterest",
    "employer_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140389",
    "first_seen": "2026-10-02",
@@ -257818,7 +257919,7 @@
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=4916795"
   },
   "pinterest:8091b204ad7c": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Pinterest",
    "employer_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121543",
    "first_seen": "2026-10-08",
@@ -257847,7 +257948,7 @@
   "pinterest:86683d12bf8f": {
    "applied_on": "2026-10-22",
    "applied_via": "autoapply",
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Pinterest",
    "employer_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838591",
    "first_seen": "2026-10-02",
@@ -258231,7 +258332,8 @@
    "url": "https://jobs.lever.co/pivotal/3a80913d-886a-4d22-bf5e-9a011b157ec4/apply"
   },
   "pivotal-solutions:a8e4a8fd63ca": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Pivotal Solutions",
    "first_seen": "2026-09-30",
    "location": "Lincoln, NE",
@@ -258749,7 +258851,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472581462"
   },
   "plante-moran:dc8c2999b6b8": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Plante Moran",
    "first_seen": "2026-10-02",
    "location": "Chicago, IL",
@@ -258925,7 +259027,7 @@
    "url": "https://www.linkedin.com/jobs/view/4486974837"
   },
   "plenful:5d6621944e2e": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Plenful",
    "first_seen": "2026-10-02",
    "location": "San Francisco, CA",
@@ -259187,7 +259289,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472790241"
   },
   "poet:d816133b1249": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "POET",
    "first_seen": "2026-09-30",
    "location": "Sioux Falls, SD",
@@ -259327,7 +259429,7 @@
   "point72:9be14b45f819": {
    "checked_at": "2026-12-06",
    "company": "Point72",
-   "employer_checked": "2026-12-03",
+   "employer_checked": "2026-12-10",
    "first_seen": "2026-11-17",
    "location": "Stamford, CT, USA",
    "posted_at": "2026-11-16",
@@ -259872,7 +259974,7 @@
    "url": "https://www.linkedin.com/jobs/view/4476303064"
   },
   "pratt-whitney:33bcbc07c518": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Pratt & Whitney",
    "first_seen": "2026-10-01",
    "location": "East Hartford, CT",
@@ -260198,7 +260300,7 @@
    "url": "https://www.linkedin.com/jobs/view/4442870207"
   },
   "prelim:882315822d04": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Prelim",
    "first_seen": "2026-10-09",
    "location": "",
@@ -260537,7 +260639,7 @@
    "url": "https://www.linkedin.com/jobs/view/4490782424"
   },
   "prime-video-amazon-mgm-studios:3b7ac0140552": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Prime Video & Amazon MGM Studios",
    "first_seen": "2026-09-29",
    "location": "Arlington, VA",
@@ -260926,7 +261028,7 @@
    "url": "https://www.linkedin.com/jobs/view/4461405694"
   },
   "procter-gamble:094720dc57f2": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Procter & Gamble",
    "employer_checked": "2026-11-02",
    "first_seen": "2026-10-03",
@@ -262651,7 +262753,7 @@
    "url": "https://jobs.ashbyhq.com/pylon-labs/fcea8b52-81f1-4b0c-b575-d7b180faec4d/application"
   },
   "pylon:95fb5a7cac80": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Pylon",
    "employer_url": "https://jobs.ashbyhq.com/pylon-labs/fcea8b52-81f1-4b0c-b575-d7b180faec4d/application",
    "first_seen": "2026-10-05",
@@ -262668,7 +262770,7 @@
   "pylon:e4ed278d767f": {
    "applied_on": "2026-10-27",
    "applied_via": "autoapply",
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Pylon",
    "employer_url": "https://jobs.ashbyhq.com/pylon-labs/38814ce7-217b-40f2-9ba5-8a7733a5691d/application",
    "first_seen": "2026-10-04",
@@ -263124,7 +263226,7 @@
    "url": "https://www.linkedin.com/jobs/view/4425829354"
   },
   "qualcomm:baecddd36c5a": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
    "company": "Qualcomm",
    "first_seen": "2026-09-24",
    "location": "San Diego, CA",
@@ -263300,7 +263402,7 @@
    "url": "https://www.linkedin.com/jobs/view/4469537881"
   },
   "qualitrol:b9112f18bb54": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
    "company": "Qualitrol",
    "first_seen": "2026-09-27",
    "location": "Rochester, NY",
@@ -263571,7 +263673,7 @@
    "url": "https://www.linkedin.com/jobs/view/4378452905"
   },
   "quantifind:a8590c7061da": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Quantifind",
    "first_seen": "2026-10-03",
    "location": "Palo Alto, CA",
@@ -263714,7 +263816,8 @@
    "url": "https://www.linkedin.com/jobs/view/4479708770"
   },
   "quartus-engineering:b7ec0e936a32": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Quartus Engineering",
    "first_seen": "2026-10-01",
    "location": "San Diego, CA",
@@ -264648,7 +264751,7 @@
    "url": "https://www.linkedin.com/jobs/view/4463906975"
   },
   "rain:ecdbed38552d": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Rain",
    "first_seen": "2026-10-02",
    "location": "New York, NY",
@@ -264739,7 +264842,7 @@
    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11153"
   },
   "ralph-lauren:eaaa22487ddf": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Ralph Lauren",
    "first_seen": "2026-10-04",
    "location": "New York, NY",
@@ -265441,7 +265544,7 @@
   "ramp:a2acd4a38ef1": {
    "applied_on": "2026-10-25",
    "applied_via": "autoapply",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Ramp",
    "employer_url": "https://jobs.ashbyhq.com/ramp/be496b52-cfbf-494e-b862-61fb4a188b24",
    "first_seen": "2026-09-27",
@@ -266279,7 +266382,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471689338"
   },
   "raytheon:0788116d14cb": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Raytheon",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-06",
@@ -266496,7 +266599,8 @@
    "url": "https://www.linkedin.com/jobs/view/4481775607"
   },
   "raytheon:433885b1b069": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Raytheon",
    "employer_checked": "2026-10-31",
    "employer_url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Embedded-Software-Developer-I---Onsite-_01880909",
@@ -266679,7 +266783,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473962443"
   },
   "raytheon:7677158e9e9b": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Raytheon",
    "first_seen": "2026-10-01",
    "location": "Woburn, MA",
@@ -266756,7 +266860,8 @@
    "url": "https://www.linkedin.com/jobs/view/4480306692"
   },
   "raytheon:96009fccdb52": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Raytheon",
    "first_seen": "2026-09-23",
    "location": "Tewksbury, MA",
@@ -267067,7 +267172,8 @@
    "url": "https://www.linkedin.com/jobs/view/4459671754"
   },
   "raytheon:ee5791bebca3": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Raytheon",
    "employer_checked": "2026-11-02",
    "first_seen": "2026-10-04",
@@ -267572,7 +267678,8 @@
    "url": "https://www.linkedin.com/jobs/view/4466038848"
   },
   "red-hat:3d43f976ebba": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Red Hat",
    "first_seen": "2026-09-30",
    "location": "Lowell, MA",
@@ -267586,7 +267693,8 @@
    "url": "https://www.linkedin.com/jobs/view/4463560064"
   },
   "red-hat:3e1b19ccfc6b": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Red Hat",
    "first_seen": "2026-10-01",
    "location": "Boston, MA",
@@ -267644,7 +267752,8 @@
    "url": "https://www.linkedin.com/jobs/view/4464109806"
   },
   "red-hat:e8fc0c99caf4": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Red Hat",
    "first_seen": "2026-10-01",
    "location": "Lowell, MA",
@@ -267806,7 +267915,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471445555"
   },
   "reddit-inc:1a87ae772b5f": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Reddit, Inc.",
    "employer_url": "https://job-boards.greenhouse.io/reddit/jobs/8194576",
    "first_seen": "2026-10-03",
@@ -268551,7 +268660,7 @@
    "url": "https://www.linkedin.com/jobs/view/4407646047"
   },
   "reflexive-concepts:0091f8c28286": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Reflexive Concepts",
    "first_seen": "2026-10-06",
    "location": "Columbia, MD",
@@ -268811,7 +268920,7 @@
    "url": "https://www.linkedin.com/jobs/view/4450178979"
   },
   "rei-systems:98ad631fdeac": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "REI Systems",
    "first_seen": "2026-10-03",
    "location": "Sterling, VA",
@@ -268939,7 +269048,7 @@
    "url": "https://www.linkedin.com/jobs/view/4491499062"
   },
   "relativity-space:b3fe753c0d90": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Relativity Space",
    "first_seen": "2026-10-06",
    "location": "Long Beach, CA",
@@ -270775,7 +270884,7 @@
    "url": "https://www.linkedin.com/jobs/view/4485744202"
   },
   "responsiv:9de4dcd8b1e5": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Responsiv",
    "first_seen": "2026-09-30",
    "location": "",
@@ -271366,7 +271475,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471659705"
   },
   "ricoh-usa-inc:f7adfbe16296": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Ricoh USA, Inc.",
    "first_seen": "2026-10-02",
    "location": "Boulder, CO",
@@ -271466,7 +271575,7 @@
    "url": "https://www.linkedin.com/jobs/view/4407160860"
   },
   "rillet:d5d717a5f272": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
    "company": "Rillet",
    "first_seen": "2026-09-27",
    "location": "New York, NY",
@@ -271566,7 +271675,8 @@
    "url": "https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771"
   },
   "riot-games:1afea13316a5": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Riot Games",
    "employer_checked": "2026-11-02",
    "first_seen": "2026-10-04",
@@ -272244,7 +272354,7 @@
    "url": "https://www.linkedin.com/jobs/view/4476851867"
   },
   "rivian:7d88314f2410": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Rivian",
    "first_seen": "2026-10-01",
    "location": "Palo Alto, CA",
@@ -272345,7 +272455,8 @@
    "url": "https://www.linkedin.com/jobs/view/4481371331"
   },
   "rk-infotech-llc:13c26c81febc": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "RK Infotech LLC",
    "first_seen": "2026-10-07",
    "location": "Tampa, FL",
@@ -272632,7 +272743,7 @@
   "robinhood:208848790b8f": {
    "applied_on": "2026-10-22",
    "applied_via": "autoapply",
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Robinhood",
    "employer_url": "https://boards.greenhouse.io/robinhood/jobs/7263592?t=gh_src=&gh_jid=7263592",
    "first_seen": "2026-10-01",
@@ -272715,7 +272826,7 @@
   "robinhood:66f6b28c9fa7": {
    "applied_on": "2026-10-21",
    "applied_via": "autoapply",
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Robinhood",
    "employer_url": "https://boards.greenhouse.io/robinhood/jobs/8258305?t=gh_src=&gh_jid=8258305",
    "first_seen": "2026-10-07",
@@ -273565,7 +273676,8 @@
    "url": "https://www.linkedin.com/jobs/view/4488914187"
   },
   "robostrategy-advisors:f49a422c2bd5": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "RoboStrategy Advisors",
    "first_seen": "2026-10-06",
    "location": "United States",
@@ -273970,7 +274082,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472644787"
   },
   "rogo:322d575c9e4f": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Rogo",
    "first_seen": "2026-09-27",
    "location": "New York, NY",
@@ -274469,7 +274581,7 @@
    "url": "https://www.linkedin.com/jobs/view/4463615640"
   },
   "rovisys:a049a22735cf": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "RoviSys",
    "first_seen": "2026-09-29",
    "location": "Portage, MI",
@@ -279079,7 +279191,7 @@
    "url": "https://www.linkedin.com/jobs/view/4487069094"
   },
   "safety-national:332b163e3aee": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Safety National",
    "first_seen": "2026-10-07",
    "location": "St Louis, MO",
@@ -279669,7 +279781,7 @@
    "url": "https://www.linkedin.com/jobs/view/4454887553"
   },
   "saic:dc6bd595bb9c": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "SAIC",
    "first_seen": "2026-10-07",
    "location": "Silver Spring, MD",
@@ -279697,7 +279809,8 @@
    "url": "https://www.linkedin.com/jobs/view/4466302897"
   },
   "saic:ea756ec7488b": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "SAIC",
    "first_seen": "2026-10-04",
    "location": "Beale Air Force Base, CA",
@@ -280751,7 +280864,8 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/DevOps-Engineer---Member-of-Technical-Staff--MTS-_JR364486"
   },
   "salesforce:6847132a90d5": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Salesforce",
    "employer_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR355250-1",
    "first_seen": "2026-10-05",
@@ -282245,7 +282359,8 @@
    "url": "https://www.linkedin.com/jobs/view/4439435361"
   },
   "salk-institute-for-biological-studies:13c7c877ddd9": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Salk Institute for Biological Studies",
    "first_seen": "2026-09-26",
    "location": "",
@@ -282990,7 +283105,7 @@
    "url": "https://www.linkedin.com/jobs/view/4489267893"
   },
   "sandia-national-laboratories:e5ea1d4ac284": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Sandia National Laboratories",
    "first_seen": "2026-10-05",
    "location": "Albuquerque, NM",
@@ -283745,7 +283860,7 @@
    "url": "https://www.linkedin.com/jobs/view/4400662187"
   },
   "scale-ai:7f335f58657b": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
    "company": "Scale AI",
    "employer_url": "https://job-boards.greenhouse.io/scaleai/jobs/4643029005",
    "first_seen": "2026-09-23",
@@ -283874,7 +283989,7 @@
    "url": "https://www.linkedin.com/jobs/view/4445203678"
   },
   "scale-ai:a1b1a7b82340": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Scale AI",
    "employer_url": "https://job-boards.greenhouse.io/scaleai/jobs/4631848005",
    "first_seen": "2026-10-02",
@@ -285709,7 +285824,7 @@
    "url": "https://www.linkedin.com/jobs/view/4453629111"
   },
   "sentrilock:7017ad7d19e3": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "SentriLock",
    "first_seen": "2026-10-06",
    "location": "West Chester, OH",
@@ -286166,7 +286281,8 @@
    "url": "https://www.linkedin.com/jobs/view/4479243438"
   },
   "servicenow:f98fc1034dd0": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "ServiceNow",
    "employer_checked": "2026-11-01",
    "employer_url": "https://jobs.smartrecruiters.com/ServiceNow/744000138174539",
@@ -286503,7 +286619,7 @@
    "url": "https://www.linkedin.com/jobs/view/4446852152"
   },
   "shi-international-corp:daf091bd37f7": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "SHI International Corp.",
    "first_seen": "2026-10-02",
    "location": "Somerset, NJ",
@@ -287571,7 +287687,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471934244"
   },
   "siemens-digital-industries-software:4700d9fcce12": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Siemens Digital Industries Software",
    "first_seen": "2026-10-05",
    "location": "Livonia, MI",
@@ -287585,7 +287701,7 @@
    "url": "https://www.linkedin.com/jobs/view/4456611969"
   },
   "siemens-digital-industries-software:874aed8b10c1": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Siemens Digital Industries Software",
    "first_seen": "2026-10-04",
    "location": "Mason, MI",
@@ -288453,7 +288569,7 @@
    "url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/REQ-SWAP-Software-Engineer-I---DevOps---DevSecOps_R26535"
   },
   "sierra-space:2e6ab1fff2d2": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Sierra Space",
    "first_seen": "2026-10-02",
    "location": "Centennial, CO",
@@ -288491,7 +288607,7 @@
    "url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/Software-Engineer-I---Flight-Software_R26391-1"
   },
   "sierra-space:b82b153c3d4b": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Sierra Space",
    "employer_checked": "2026-11-01",
    "employer_url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/P28961-Cybersecurity-Engineer-III_R26264-2",
@@ -289240,7 +289356,8 @@
    "url": "https://www.linkedin.com/jobs/view/4429589821"
   },
   "sift:7f41548fd0e1": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Sift",
    "first_seen": "2026-09-30",
    "location": "San Francisco, CA",
@@ -289327,7 +289444,7 @@
    "url": "https://www.linkedin.com/jobs/view/4446140208"
   },
   "sigma-beauty:8417a1813584": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Sigma Beauty",
    "first_seen": "2026-10-09",
    "location": "St Paul, MN",
@@ -289450,7 +289567,7 @@
    "url": "https://www.linkedin.com/jobs/view/4484135122"
   },
   "sigma:5ea50dac6a1e": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Sigma",
    "first_seen": "2026-10-07",
    "location": "New York, NY",
@@ -289478,7 +289595,7 @@
    "url": "https://www.linkedin.com/jobs/view/4444712791"
   },
   "sigma:6c458cf48565": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Sigma",
    "first_seen": "2026-10-07",
    "location": "New York, NY",
@@ -289778,7 +289895,7 @@
    "url": "https://www.linkedin.com/jobs/view/4483112223"
   },
   "simis-inc:dc84509b092f": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "SimIS Inc.",
    "first_seen": "2026-10-06",
    "location": "Suffolk, VA",
@@ -290921,7 +291038,7 @@
    "url": "https://www.linkedin.com/jobs/view/4459428086"
   },
   "slalom:29e77c1c9047": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
    "company": "Slalom",
    "first_seen": "2026-09-27",
    "location": "Philadelphia, PA",
@@ -291093,7 +291210,7 @@
    "url": "https://www.linkedin.com/jobs/view/4460076587"
   },
   "slalom:dd45695fbc60": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Slalom",
    "first_seen": "2026-09-27",
    "location": "New York, NY",
@@ -291679,7 +291796,7 @@
    "url": "https://www.linkedin.com/jobs/view/4437445193"
   },
   "snap-inc:7aa350b07687": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Snap Inc.",
    "first_seen": "2026-10-02",
    "location": "Bellevue, WA",
@@ -291928,7 +292045,7 @@
    "url": "https://www.linkedin.com/jobs/view/4474545703"
   },
   "snap-inc:c95d89b4458a": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Snap Inc.",
    "first_seen": "2026-10-02",
    "location": "Los Angeles, CA",
@@ -292016,7 +292133,7 @@
    "url": "https://www.linkedin.com/jobs/view/4436433918"
   },
   "snap-inc:efdf7e336529": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Snap Inc.",
    "first_seen": "2026-10-05",
    "location": "Los Angeles, CA",
@@ -292061,7 +292178,8 @@
    "url": "https://www.linkedin.com/jobs/view/4472215529"
   },
   "snap-inc:ffce608f784c": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Snap Inc.",
    "first_seen": "2026-10-01",
    "location": "Los Angeles, CA",
@@ -292344,7 +292462,7 @@
   "snowflake:43b9c14bfb1b": {
    "applied_on": "2026-10-22",
    "applied_via": "autoapply",
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Snowflake",
    "employer_url": "https://jobs.ashbyhq.com/snowflake/3eb872af-0ab1-4986-8f72-e7321fcd1538",
    "first_seen": "2026-10-02",
@@ -292438,7 +292556,7 @@
    "workplace": "Hybrid"
   },
   "snowflake:916267df0c46": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Snowflake",
    "employer_url": "https://jobs.ashbyhq.com/snowflake/143a2248-564b-4cfa-85f5-d47bac911d74",
    "first_seen": "2026-09-29",
@@ -292679,7 +292797,7 @@
   "snowflake:bd7aae806c44": {
    "applied_on": "2026-10-22",
    "applied_via": "autoapply",
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Snowflake",
    "employer_url": "https://jobs.ashbyhq.com/snowflake/3eb872af-0ab1-4986-8f72-e7321fcd1538",
    "first_seen": "2026-10-01",
@@ -293238,7 +293356,7 @@
    "url": "https://www.linkedin.com/jobs/view/4474226787"
   },
   "solomon-page:4fcbd059d4db": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Solomon Page",
    "first_seen": "2026-10-05",
    "location": "New York, NY",
@@ -298595,7 +298713,8 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8784089002?gh_jid=8784089002"
   },
   "spacex:9f6ef34963a8": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "SpaceX",
    "employer_url": "https://boards.greenhouse.io/spacex/jobs/8562437002?gh_jid=8562437002",
    "first_seen": "2026-09-30",
@@ -301784,7 +301903,7 @@
    "url": "https://www.linkedin.com/jobs/view/4459999590"
   },
   "sphinx-defense:61afc379bb76": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Sphinx Defense",
    "first_seen": "2026-09-30",
    "location": "Colorado Springs, CO",
@@ -301827,7 +301946,8 @@
    "url": "https://www.linkedin.com/jobs/view/4474483598"
   },
   "spire-government:a0e24934fb2e": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Spire Government",
    "first_seen": "2026-10-06",
    "location": "Boulder, CO",
@@ -302304,7 +302424,7 @@
    "url": "https://www.linkedin.com/jobs/view/4450160218"
   },
   "springs-window-fashions:b3a554b57cf3": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Springs Window Fashions",
    "first_seen": "2026-10-07",
    "location": "New York, NY",
@@ -302567,7 +302687,8 @@
    "url": "https://www.linkedin.com/jobs/view/4484138345"
   },
   "squarespace:d9ff56f0ac70": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Squarespace",
    "first_seen": "2026-10-02",
    "location": "New York, NY",
@@ -302906,7 +303027,7 @@
    "url": "https://www.linkedin.com/jobs/view/4485622705"
   },
   "stanley-black-decker-inc:5668a227fe1c": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Stanley Black & Decker, Inc.",
    "first_seen": "2026-10-01",
    "location": "Towson, MD",
@@ -304681,7 +304802,7 @@
    "url": "https://grnh.se/abfli75k1us"
   },
   "stifel-financial-corp:37efefd24084": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Stifel Financial Corp.",
    "first_seen": "2026-10-02",
    "location": "Memphis, TN",
@@ -305223,7 +305344,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8187574"
   },
   "stripe:1e7710978c0c": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Stripe",
    "employer_url": "https://stripe.com/jobs/search?gh_jid=8128744",
    "first_seen": "2026-10-01",
@@ -305421,7 +305542,8 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8301936"
   },
   "stripe:3bd1f7fe773d": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Stripe",
    "employer_url": "https://stripe.com/jobs/search?gh_jid=7232592",
    "first_seen": "2026-09-24",
@@ -306132,7 +306254,7 @@
   "stripe:89afa4b1b9aa": {
    "applied_on": "2026-10-25",
    "applied_via": "autoapply",
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-10",
    "company": "Stripe",
    "employer_url": "https://stripe.com/jobs/search?gh_jid=6042172",
    "first_seen": "2026-09-27",
@@ -306926,7 +307048,8 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7557899"
   },
   "stripe:f173159723f4": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Stripe",
    "first_seen": "2026-10-01",
    "location": "San Francisco, CA",
@@ -308310,7 +308433,8 @@
    "url": "https://www.linkedin.com/jobs/view/4328938831"
   },
   "supernova-technology:19adaa34578e": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Supernova Technology™",
    "first_seen": "2026-10-01",
    "location": "Chicago, IL",
@@ -308656,7 +308780,7 @@
    "url": "https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e/application?embed=true"
   },
   "swarm-aero:60a0fb2787f7": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Swarm Aero",
    "first_seen": "2026-09-28",
    "location": "",
@@ -309807,7 +309931,7 @@
    "url": "https://www.linkedin.com/jobs/view/4476737891"
   },
   "synopsys-inc:10706cb21336": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Synopsys Inc",
    "first_seen": "2026-10-05",
    "location": "Austin, TX",
@@ -310644,7 +310768,7 @@
    "url": "https://jobs.ashbyhq.com/tacit/561245bf-8341-45ba-802c-2fa8bb475da0/application?embed=true"
   },
   "tacit:fb6efc187915": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Tacit",
    "first_seen": "2026-10-02",
    "location": "San Francisco, CA",
@@ -312455,7 +312579,7 @@
    "url": "https://www.linkedin.com/jobs/view/4481139923"
   },
   "tanium:6cbd0c495bf5": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Tanium",
    "first_seen": "2026-10-02",
    "location": "Durham, NC",
@@ -313684,7 +313808,7 @@
    "url": "https://www.linkedin.com/jobs/view/4460919897"
   },
   "tata-consultancy-services:09158a5a70b9": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Tata Consultancy Services",
    "first_seen": "2026-09-30",
    "location": "Irvine, CA",
@@ -313727,7 +313851,7 @@
    "url": "https://www.linkedin.com/jobs/view/4453270200"
   },
   "tata-consultancy-services:2057e100288a": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Tata Consultancy Services",
    "first_seen": "2026-09-30",
    "location": "Marlborough, MA",
@@ -313798,7 +313922,7 @@
    "url": "https://www.linkedin.com/jobs/view/4450188680"
   },
   "tata-consultancy-services:39c4ded5eb5e": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Tata Consultancy Services",
    "first_seen": "2026-10-06",
    "location": "Alpharetta, GA",
@@ -313840,7 +313964,7 @@
    "url": "https://www.linkedin.com/jobs/view/4469478434"
   },
   "tata-consultancy-services:413155d6d1e1": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Tata Consultancy Services",
    "first_seen": "2026-09-28",
    "location": "Dallas, TX",
@@ -313999,7 +314123,7 @@
    "url": "https://www.linkedin.com/jobs/view/4462338161"
   },
   "tata-consultancy-services:73ceefa30eec": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Tata Consultancy Services",
    "first_seen": "2026-09-30",
    "location": "Cincinnati, OH",
@@ -314058,7 +314182,7 @@
    "url": "https://www.linkedin.com/jobs/view/4457641954"
   },
   "tata-consultancy-services:8a3338b5bc03": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Tata Consultancy Services",
    "first_seen": "2026-10-06",
    "location": "Sunrise, FL",
@@ -314086,7 +314210,7 @@
    "url": "https://www.linkedin.com/jobs/view/4462305040"
   },
   "tata-consultancy-services:93074a9af8b7": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Tata Consultancy Services",
    "first_seen": "2026-10-02",
    "location": "Philadelphia, PA",
@@ -314100,7 +314224,7 @@
    "url": "https://www.linkedin.com/jobs/view/4455431418"
   },
   "tata-consultancy-services:9c1ed2298a77": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Tata Consultancy Services",
    "first_seen": "2026-10-07",
    "location": "Conroe, TX",
@@ -314156,7 +314280,7 @@
    "url": "https://www.linkedin.com/jobs/view/4461934161"
   },
   "tata-consultancy-services:ac71c59f1c00": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Tata Consultancy Services",
    "first_seen": "2026-09-30",
    "location": "Irvine, CA",
@@ -314284,7 +314408,7 @@
    "url": "https://www.linkedin.com/jobs/view/4453266222"
   },
   "tata-consultancy-services:dcb262d072fd": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Tata Consultancy Services",
    "first_seen": "2026-10-04",
    "location": "Irving, TX",
@@ -314576,7 +314700,7 @@
    "url": "https://www.linkedin.com/jobs/view/4490660423"
   },
   "teamworks:b3f2dcba4956": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Teamworks",
    "first_seen": "2026-10-01",
    "location": "",
@@ -315241,7 +315365,8 @@
    "url": "https://www.linkedin.com/jobs/view/4472762678"
   },
   "teksynap:5c12f959edde": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TekSynap",
    "first_seen": "2026-10-01",
    "location": "Columbus, OH",
@@ -316014,7 +316139,8 @@
    "url": "https://www.linkedin.com/jobs/view/4479628908"
   },
   "terraclear-inc:48fe03e023cf": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TerraClear Inc",
    "first_seen": "2026-10-03",
    "location": "Issaquah, WA",
@@ -316904,7 +317030,7 @@
    "url": "https://www.linkedin.com/jobs/view/4451383633"
   },
   "thales:736d072d4c1a": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Thales",
    "first_seen": "2026-09-25",
    "location": "Orlando, FL",
@@ -318430,7 +318556,8 @@
    "url": "https://www.linkedin.com/jobs/view/4478132549"
   },
   "the-home-depot:1b5b671eb31d": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "The Home Depot",
    "employer_checked": "2026-11-02",
    "employer_url": "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Associate-Data-Scientist---Decision-Analytics_Req186435",
@@ -318495,7 +318622,8 @@
    "url": "https://www.linkedin.com/jobs/view/4473883054"
   },
   "the-home-depot:7cf7317cf149": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "The Home Depot",
    "first_seen": "2026-10-02",
    "location": "Atlanta, GA",
@@ -319498,7 +319626,7 @@
    "url": "https://ttc.wd1.myworkdayjobs.com/en-US/Toro_External_Careers/job/Perry-OK/Hardware-and-Software-Engineering-Intern---Ditch-Witch_JR17183"
   },
   "the-toro-company:b6f3df474c1c": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "The Toro Company",
    "employer_url": "https://ttc.wd1.myworkdayjobs.com/en-US/Toro_External_Careers/job/Perry-OK/Hardware-and-Software-Engineering-Intern---Ditch-Witch_JR17183",
    "first_seen": "2026-10-05",
@@ -319673,7 +319801,7 @@
    "url": "https://www.linkedin.com/jobs/view/4489845812"
   },
   "the-university-of-texas-at-austin:1be63585bc49": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "The University of Texas at Austin",
    "first_seen": "2026-10-05",
    "location": "Austin, TX",
@@ -319717,7 +319845,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472227587"
   },
   "the-voleon-group:0f1218032ad8": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "The Voleon Group",
    "employer_checked": "2026-11-01",
    "employer_url": "https://jobs.ashbyhq.com/voleon/d732fd5a-ac98-4985-9e60-d1d59f02a66c",
@@ -320804,7 +320932,7 @@
    "url": "https://www.linkedin.com/jobs/view/4415164166"
   },
   "thomson-reuters:de018fdaa733": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Thomson Reuters",
    "employer_checked": "2026-11-07",
    "first_seen": "2026-10-09",
@@ -321240,7 +321368,7 @@
    "url": "https://www.linkedin.com/jobs/view/4490080475"
   },
   "tiktok-usds-joint-venture:4721e82842f1": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "TikTok USDS Joint Venture",
    "first_seen": "2026-10-07",
    "location": "Seattle, WA",
@@ -321297,7 +321425,7 @@
    "url": "https://www.linkedin.com/jobs/view/4483524230"
   },
   "tiktok-usds-joint-venture:4ba5bee7f613": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "TikTok USDS Joint Venture",
    "first_seen": "2026-09-30",
    "location": "Seattle, WA",
@@ -321386,7 +321514,7 @@
    "url": "https://www.linkedin.com/jobs/view/4482707204"
   },
   "tiktok-usds-joint-venture:60b5125d3189": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "TikTok USDS Joint Venture",
    "first_seen": "2026-10-06",
    "location": "San Jose, CA",
@@ -322109,7 +322237,8 @@
    "url": "https://lifeattiktok.com/search/7668415591670417717"
   },
   "tiktok:03a36d32c4fd": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "Seattle, WA",
@@ -322147,7 +322276,7 @@
    "url": "https://lifeattiktok.com/search/7675847556668295429"
   },
   "tiktok:052e1ee505fa": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "San Jose, CA",
@@ -322227,7 +322356,8 @@
    "url": "https://lifeattiktok.com/search/7703777085291415813"
   },
   "tiktok:092fbbcfd0c7": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-05",
    "location": "San Jose, CA",
@@ -322434,7 +322564,8 @@
    "url": "https://www.linkedin.com/jobs/view/4446285265"
   },
   "tiktok:131d0c0b1c12": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -322500,7 +322631,7 @@
    "url": "https://lifeattiktok.com/search/7668881813744191749"
   },
   "tiktok:157828e25002": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "Seattle, WA",
@@ -322592,7 +322723,8 @@
    "url": "https://lifeattiktok.com/search/7668834837268138293"
   },
   "tiktok:20a6db55aeb3": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -322714,7 +322846,8 @@
    "url": "https://lifeattiktok.com/search/7694360097210861829"
   },
   "tiktok:28e71430ff9e": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -322742,7 +322875,8 @@
    "url": "https://www.linkedin.com/jobs/view/4448274877"
   },
   "tiktok:2acd0db08486": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "San Jose, CA",
@@ -322756,7 +322890,7 @@
    "url": "https://www.linkedin.com/jobs/view/4447905377"
   },
   "tiktok:2b7677e1fce0": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -322886,7 +323020,8 @@
    "url": "https://lifeattiktok.com/search/7667934635573692725"
   },
   "tiktok:31cf6414a2ab": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -322980,7 +323115,8 @@
    "url": "https://lifeattiktok.com/search/7675128776856029445"
   },
   "tiktok:360dd5da09fb": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "Seattle, WA",
@@ -323172,7 +323308,8 @@
    "url": "https://lifeattiktok.com/search/7668445566565321013"
   },
   "tiktok:3ff428e95561": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-29",
    "location": "San Jose, CA",
@@ -323222,7 +323359,7 @@
    "url": "https://lifeattiktok.com/search/7667933335084124469"
   },
   "tiktok:42935558263b": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -323279,7 +323416,8 @@
    "url": "https://lifeattiktok.com/search/7673663349758675205"
   },
   "tiktok:444ad43d1724": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-03",
    "location": "San Jose, CA",
@@ -323332,7 +323470,8 @@
    "url": "https://www.linkedin.com/jobs/view/4447909254"
   },
   "tiktok:4806c417caec": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "San Jose, CA",
@@ -323469,7 +323608,8 @@
    "url": "https://www.linkedin.com/jobs/view/4455604033"
   },
   "tiktok:516beb7c3949": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -323611,7 +323751,8 @@
    "url": "https://lifeattiktok.com/search/7694045967754889477"
   },
   "tiktok:550378438185": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "San Jose, CA",
@@ -323637,7 +323778,8 @@
    "url": "https://lifeattiktok.com/search/7670287013157095733"
   },
   "tiktok:5705390f09f3": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -323825,7 +323967,7 @@
    "url": "https://lifeattiktok.com/search/7694357619162532149"
   },
   "tiktok:605ba0e4d483": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "San Jose, CA",
@@ -323994,7 +324136,8 @@
    "url": "https://www.linkedin.com/jobs/view/4343679484"
   },
   "tiktok:6cb516226f85": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "Seattle, WA",
@@ -324147,7 +324290,8 @@
    "url": "https://lifeattiktok.com/search/7676276048527214901"
   },
   "tiktok:75f463faaf6a": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "San Jose, CA",
@@ -324161,7 +324305,8 @@
    "url": "https://www.linkedin.com/jobs/view/4447688292"
   },
   "tiktok:76a8488b0cc7": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "San Jose, CA",
@@ -324203,7 +324348,8 @@
    "url": "https://lifeattiktok.com/search/7667338938890930437"
   },
   "tiktok:796e22adcb30": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "Seattle, WA",
@@ -324301,7 +324447,8 @@
    "url": "https://lifeattiktok.com/search/7669943120351906053"
   },
   "tiktok:7f5cf55832c2": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -324316,7 +324463,8 @@
    "url": "https://www.linkedin.com/jobs/view/4447690234"
   },
   "tiktok:8128d9cf5e07": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -324331,7 +324479,7 @@
    "url": "https://www.linkedin.com/jobs/view/4447692214"
   },
   "tiktok:816b79a33aff": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "Seattle, WA",
@@ -324504,7 +324652,8 @@
    "url": "https://www.linkedin.com/jobs/view/4447674726"
   },
   "tiktok:8f25333d2c53": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "San Jose, CA",
@@ -324547,7 +324696,8 @@
    "url": "https://www.linkedin.com/jobs/view/4453715831"
   },
   "tiktok:90cf8bf0ffb4": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "San Jose, CA",
@@ -324614,7 +324764,8 @@
    "url": "https://lifeattiktok.com/search/7669702702763018501"
   },
   "tiktok:9466d22ed297": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-29",
    "location": "Seattle, WA",
@@ -324699,7 +324850,8 @@
    "url": "https://lifeattiktok.com/search/7672976491146004741"
   },
   "tiktok:969d7b36d2d3": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -324751,7 +324903,8 @@
    "url": "https://lifeattiktok.com/search/7704986879082907909"
   },
   "tiktok:99339d9e9e10": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -324863,7 +325016,8 @@
    "url": "https://www.linkedin.com/jobs/view/4448495898"
   },
   "tiktok:9db032fa74c6": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "Seattle, WA",
@@ -324922,7 +325076,7 @@
    "url": "https://www.linkedin.com/jobs/view/4448295047"
   },
   "tiktok:a07a5069eb33": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "San Jose, CA",
@@ -324962,7 +325116,8 @@
    "url": "https://www.linkedin.com/jobs/view/4477957367"
   },
   "tiktok:a6cc2d25fa86": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "San Jose, CA",
@@ -325070,7 +325225,8 @@
    "url": "https://www.linkedin.com/jobs/view/4447915146"
   },
   "tiktok:afe12ba7169b": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -325127,7 +325283,8 @@
    "url": "https://www.linkedin.com/jobs/view/4455600054"
   },
   "tiktok:b27d18c99480": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -325249,7 +325406,8 @@
    "url": "https://www.linkedin.com/jobs/view/4369879280"
   },
   "tiktok:b71210e01fd9": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -325455,7 +325613,8 @@
    "url": "https://www.linkedin.com/jobs/view/4452786311"
   },
   "tiktok:c51d3e7827de": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-04",
    "location": "San Jose, CA",
@@ -325493,7 +325652,8 @@
    "url": "https://lifeattiktok.com/search/7664533229944178949"
   },
   "tiktok:cac37664668f": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -325508,7 +325668,8 @@
    "url": "https://www.linkedin.com/jobs/view/4446286259"
   },
   "tiktok:cae8a61c979e": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-29",
    "location": "San Jose, CA",
@@ -325782,7 +325943,7 @@
    "url": "https://lifeattiktok.com/search/7687630614472149301"
   },
   "tiktok:d950d4aa5ac8": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -325874,7 +326035,7 @@
    "url": "https://lifeattiktok.com/search/7667934169444485429"
   },
   "tiktok:e105747c673d": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -325961,7 +326122,8 @@
    "url": "https://www.linkedin.com/jobs/view/4447909252"
   },
   "tiktok:e5bd0277e288": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "Seattle, WA",
@@ -326081,7 +326243,8 @@
    "url": "https://lifeattiktok.com/search/7669705785962727733"
   },
   "tiktok:ec8021a67d6c": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -326095,7 +326258,8 @@
    "url": "https://www.linkedin.com/jobs/view/4446281814"
   },
   "tiktok:ecd9fb4cab50": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -326110,7 +326274,8 @@
    "url": "https://www.linkedin.com/jobs/view/4449982417"
   },
   "tiktok:ecfa2fed56e5": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -326233,7 +326398,8 @@
    "url": "https://www.linkedin.com/jobs/view/4449982412"
   },
   "tiktok:f73fd95dc36f": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-30",
    "location": "San Jose, CA",
@@ -326353,7 +326519,8 @@
    "url": "https://lifeattiktok.com/search/7669709472078170373"
   },
   "tiktok:fd34e1107af6": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-10-01",
    "location": "San Jose, CA",
@@ -326367,7 +326534,7 @@
    "url": "https://www.linkedin.com/jobs/view/4448274875"
   },
   "tiktok:ff3835122956": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "TikTok",
    "first_seen": "2026-09-29",
    "location": "Seattle, WA",
@@ -329115,7 +329282,7 @@
    "url": "https://www.linkedin.com/jobs/view/4484259629"
   },
   "toyota-north-america:4014c17e339c": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Toyota North America",
    "first_seen": "2026-09-24",
    "location": "Plano, TX",
@@ -330052,7 +330219,8 @@
    "url": "https://www.linkedin.com/jobs/view/4475498462"
   },
   "travelers:7f1244d635b8": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Travelers",
    "first_seen": "2026-10-02",
    "location": "Hartford, CT",
@@ -331029,7 +331197,7 @@
    "url": "https://www.linkedin.com/jobs/view/4482135899"
   },
   "tripleseat:1801a39d561f": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Tripleseat",
    "first_seen": "2026-10-09",
    "location": "",
@@ -331275,7 +331443,7 @@
    "url": "https://www.linkedin.com/jobs/view/4465321756"
   },
   "true-anomaly:68c2615ad13e": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "True Anomaly",
    "employer_checked": "2026-11-01",
    "employer_url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5257769007",
@@ -331331,7 +331499,7 @@
    "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221970007"
   },
   "true-anomaly:9d6511bf42c1": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "True Anomaly",
    "first_seen": "2026-10-02",
    "location": "Long Beach, CA",
@@ -331478,7 +331646,8 @@
    "url": "https://www.linkedin.com/jobs/view/4487208229"
   },
   "truist:1d0fa588e3c1": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Truist",
    "first_seen": "2026-10-09",
    "location": "Charlotte, NC",
@@ -331881,7 +332050,7 @@
    "url": "https://www.linkedin.com/jobs/view/4485384089"
   },
   "tsmc:44c81f68e921": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "TSMC",
    "first_seen": "2026-10-03",
    "location": "Vancouver, WA",
@@ -332145,7 +332314,7 @@
    "url": "https://www.linkedin.com/jobs/view/4434800282"
   },
   "twenty:9ba6e726eeb8": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Twenty",
    "first_seen": "2026-10-05",
    "location": "Fort Meade, MD",
@@ -332541,6 +332710,7 @@
    "url": "https://www.linkedin.com/jobs/view/4486560693"
   },
   "twitch:8421dcf92289": {
+   "checked_at": "2026-12-10",
    "company": "Twitch",
    "employer_checked": "2026-11-18",
    "employer_url": "https://job-boards.greenhouse.io/twitch/jobs/8949388002",
@@ -332643,7 +332813,7 @@
    "url": "https://www.linkedin.com/jobs/view/4481395787"
   },
   "two-sigma:0702d5095551": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Two Sigma",
    "employer_url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Software-Engineering-Full-Time-Campus-Hire-NYC/14014",
    "first_seen": "2026-10-01",
@@ -332803,7 +332973,7 @@
    "url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Software-Engineer-Enterprise-Platform-Engineering/13516"
   },
   "two-sigma:7fc13727dade": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Two Sigma",
    "employer_url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Software-Engineering-Internship-Summer-2027/14016",
    "first_seen": "2026-09-30",
@@ -333022,7 +333192,7 @@
    "url": "https://careers.twosigma.com/careers/JobDetail/New-York-City-United-States-Quantitative-Software-Engineer-Quantitative-Components/13083"
   },
   "two-six-technologies:2445623b1a32": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Two Six Technologies",
    "employer_checked": "2026-11-02",
    "employer_url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6190309004",
@@ -333038,7 +333208,7 @@
    "url": "https://www.linkedin.com/jobs/view/4466432462"
   },
   "two-six-technologies:2d51b046fb63": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Two Six Technologies",
    "first_seen": "2026-09-29",
    "location": "Chantilly, VA",
@@ -333084,7 +333254,7 @@
    "url": "https://www.linkedin.com/jobs/view/4413499190"
   },
   "two-six-technologies:6a7c208289ba": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Two Six Technologies",
    "first_seen": "2026-09-30",
    "location": "Herndon, VA",
@@ -334463,7 +334633,8 @@
    "url": "https://www.linkedin.com/jobs/view/4473392117"
   },
   "union-home-mortgage-corp:8b593ecb5de5": {
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Union Home Mortgage Corp.",
    "first_seen": "2026-09-27",
    "location": "",
@@ -334477,7 +334648,7 @@
    "url": "https://www.linkedin.com/jobs/view/4453202380"
   },
   "union-home-mortgage-corp:cf465dff4e31": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Union Home Mortgage Corp.",
    "first_seen": "2026-10-02",
    "location": "Strongsville, OH",
@@ -335098,7 +335269,8 @@
    "url": "https://www.linkedin.com/jobs/view/4470175422"
   },
   "university-of-south-florida:16b6bfdfc4f6": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "University of South Florida",
    "first_seen": "2026-09-30",
    "location": "",
@@ -335230,7 +335402,8 @@
    "url": "https://www.linkedin.com/jobs/view/4472850940"
   },
   "university-of-utah:969c4f4782b8": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "University of Utah",
    "first_seen": "2026-10-02",
    "location": "Salt Lake City, UT",
@@ -336266,7 +336439,8 @@
    "url": "https://www.linkedin.com/jobs/view/4450826464"
   },
   "ust:26ab1a214931": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "UST",
    "first_seen": "2026-09-23",
    "location": "Atlanta, GA",
@@ -336632,7 +336806,7 @@
    "url": "https://www.linkedin.com/jobs/view/4468927237"
   },
   "utah-jazz:d1deb968f556": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Utah Jazz",
    "first_seen": "2026-10-01",
    "location": "Salt Lake City, UT",
@@ -336793,7 +336967,7 @@
    "url": "https://www.linkedin.com/jobs/view/4461689767"
   },
   "v2x-inc:7da1aba3d8f5": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "V2X Inc",
    "first_seen": "2026-10-01",
    "location": "Indianapolis, IN",
@@ -337169,7 +337343,7 @@
    "url": "https://www.linkedin.com/jobs/view/4457356737"
   },
   "valorem-reply:a3af43428ea7": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Valorem Reply",
    "first_seen": "2026-10-06",
    "location": "Greater Chicago Area",
@@ -337212,7 +337386,7 @@
    "url": "https://www.linkedin.com/jobs/view/4457360721"
   },
   "valorem-reply:f9f89f86ddb7": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Valorem Reply",
    "first_seen": "2026-10-03",
    "location": "Detroit Metropolitan Area",
@@ -337508,7 +337682,7 @@
    "url": "https://www.linkedin.com/jobs/view/4485027288"
   },
   "vantive:51e87157a99c": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Vantive",
    "first_seen": "2026-10-07",
    "location": "Plymouth, MN",
@@ -337635,7 +337809,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471870143"
   },
   "vantor:f8dd6c0f6f6f": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Vantor",
    "first_seen": "2026-10-07",
    "location": "United States",
@@ -337918,7 +338092,7 @@
    "url": "https://www.linkedin.com/jobs/view/4486507888"
   },
   "vast-ai:90fb91b531ba": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Vast.ai",
    "first_seen": "2026-09-27",
    "location": "Los Angeles, CA",
@@ -338630,6 +338804,8 @@
    "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Temple-Terrace-Florida/Engineer-I-Systems-Engineering_R-1103177-1"
   },
   "verizon:008e9e66e596": {
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Verizon",
    "employer_url": "https://verizon.wd12.myworkdayjobs.com/en-US/verizon-careers/job/Branchburg-New-Jersey/Identity-Access-Management-Security-Engineer_R-1103450-1",
    "first_seen": "2026-11-10",
@@ -338917,7 +339093,8 @@
    "url": "https://www.linkedin.com/jobs/view/4463613652"
   },
   "verizon:a3ca36cf69b7": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Verizon",
    "employer_url": "https://verizon.wd12.myworkdayjobs.com/en-US/verizon-careers/job/Southlake-Texas/Network-Cyber-Security-Engineer_R-1099736-1",
    "first_seen": "2026-10-04",
@@ -339648,7 +339825,8 @@
    "url": "https://www.linkedin.com/jobs/view/4469055661"
   },
   "versant-media:d1b7f161d52b": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Versant Media",
    "first_seen": "2026-10-05",
    "location": "Orlando, FL",
@@ -339705,7 +339883,7 @@
    "url": "https://www.linkedin.com/jobs/view/4480733732"
   },
   "vertiv:11d3ff4bf84c": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Vertiv",
    "first_seen": "2026-10-02",
    "location": "Westerville, OH",
@@ -339719,7 +339897,7 @@
    "url": "https://www.linkedin.com/jobs/view/4369954288"
   },
   "vertiv:14d69ef41947": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Vertiv",
    "employer_checked": "2026-11-01",
    "first_seen": "2026-10-06",
@@ -339945,7 +340123,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473018225"
   },
   "vetjobs:0e4e048845d3": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "VetJobs",
    "first_seen": "2026-10-03",
    "location": "Chantilly, VA",
@@ -340284,7 +340462,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473065470"
   },
   "via-logic-llc:d0625d77a51f": {
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-10",
    "company": "Via Logic LLC",
    "first_seen": "2026-09-29",
    "location": "Raleigh, NC",
@@ -340358,7 +340536,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473073164"
   },
   "via-logic-llc:f7c10d970f69": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Via Logic LLC",
    "first_seen": "2026-09-29",
    "location": "Alexandria, VA",
@@ -340556,7 +340734,7 @@
    "url": "https://www.linkedin.com/jobs/view/4490300076"
   },
   "victra-verizon-authorized-retailer:34de527a217c": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Victra - Verizon Authorized Retailer",
    "first_seen": "2026-10-06",
    "location": "Durham, NC",
@@ -341585,7 +341763,8 @@
    "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Austin-TX/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Austin--TX---2027_REF089882W"
   },
   "visa:d39f4270e7c7": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Visa",
    "employer_url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Austin-TX/Software-Engineer--Operations-and-Infrastructure_REF082600W",
    "first_seen": "2026-10-07",
@@ -342093,7 +342272,8 @@
    "url": "https://www.linkedin.com/jobs/view/4472186849"
   },
   "vmd-corp:284605722d71": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "VMD Corp",
    "first_seen": "2026-10-02",
    "location": "Bethesda, MD",
@@ -342227,7 +342407,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471560379"
   },
   "volto-consulting:823a19314619": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "VOLTO Consulting",
    "first_seen": "2026-09-30",
    "location": "Seattle, WA",
@@ -345241,7 +345421,7 @@
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1"
   },
   "walmart:7ab71b81e26f": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Walmart",
    "employer_checked": "2026-11-02",
    "employer_url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-HERNDON-VA-TECH-FACILITY-VA-Herndon-Home-Office/XMLNAME--USA--Software-Engineer-III--Information-Security_R-2538215-1",
@@ -345329,7 +345509,7 @@
    "url": "https://www.linkedin.com/jobs/view/4478489930"
   },
   "wanderboat-ai:b41a36eac59b": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Wanderboat AI",
    "first_seen": "2026-09-29",
    "location": "Sunnyvale, CA",
@@ -345357,7 +345537,7 @@
    "url": "https://www.linkedin.com/jobs/view/4459047573"
   },
   "warner-bros-discovery:e0fd9688d57b": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Warner Bros. Discovery",
    "first_seen": "2026-10-07",
    "location": "Washington, DC",
@@ -346177,7 +346357,8 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8286842"
   },
   "waymo:7b9ae7b505df": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Waymo",
    "employer_url": "https://careers.withwaymo.com/jobs?gh_jid=8127006",
    "first_seen": "2026-09-27",
@@ -347000,7 +347181,7 @@
    "url": "https://www.linkedin.com/jobs/view/4449855029"
   },
   "wd:925e68f2e9ae": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "WD",
    "first_seen": "2026-10-06",
    "location": "San Jose, CA",
@@ -347631,7 +347812,8 @@
    "url": "https://www.linkedin.com/jobs/view/4484604867"
   },
   "wellmark-blue-cross-and-blue-shield:8d1cddf0b65a": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Wellmark Blue Cross and Blue Shield",
    "first_seen": "2026-09-28",
    "location": "Des Moines, IA",
@@ -348485,7 +348667,7 @@
    "url": "https://careers.westinghousenuclear.com/job/Warrendale-Summer-Intern-Software-Engineering-OR/1442826200/?ats=successfactors"
   },
   "westinghouse-electric-company:c7f6589ae443": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Westinghouse Electric Company",
    "first_seen": "2026-10-07",
    "location": "Cranberry Township, PA",
@@ -348952,7 +349134,7 @@
    "url": "https://www.linkedin.com/jobs/view/4460099703"
   },
   "whatnot:c07a403808bf": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Whatnot",
    "first_seen": "2026-09-30",
    "location": "New York, NY",
@@ -349036,7 +349218,7 @@
    "url": "https://www.linkedin.com/jobs/view/4443421993"
   },
   "whatnot:e8a33843f419": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Whatnot",
    "first_seen": "2026-10-04",
    "location": "Seattle, WA",
@@ -349066,7 +349248,7 @@
    "url": "https://www.linkedin.com/jobs/view/4471428207"
   },
   "white-sky-technologies-llc:00660ed755bf": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "White Sky Technologies LLC",
    "first_seen": "2026-10-02",
    "location": "Annapolis Junction, MD",
@@ -349672,6 +349854,8 @@
    "url": "https://www.linkedin.com/jobs/view/4470543942"
   },
   "why-hiring:bb7f6a929c10": {
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Why Hiring",
    "first_seen": "2026-11-16",
    "location": "USA",
@@ -349789,7 +349973,7 @@
    "url": "https://www.linkedin.com/jobs/view/4468928830"
   },
   "williams-international:8a6ba0b6d4a4": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Williams International",
    "first_seen": "2026-10-01",
    "location": "Pontiac, MI",
@@ -349939,7 +350123,8 @@
    "url": "https://www.linkedin.com/jobs/view/4476887608"
   },
   "winsupply:d99ed8bf28a8": {
-   "checked_at": "2026-10-02",
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Winsupply",
    "first_seen": "2026-09-24",
    "location": "Moraine, OH",
@@ -350493,6 +350678,8 @@
    "workplace": "Remote"
   },
   "wiraa:7fcc103cd302": {
+   "checked_at": "2026-12-10",
+   "closed_at": "2026-12-10",
    "company": "Wiraa",
    "first_seen": "2026-11-02",
    "location": "USA",
@@ -351079,7 +351266,7 @@
    "url": "https://www.linkedin.com/jobs/view/4427082842"
   },
   "wiz:08e97deedce8": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Wiz",
    "first_seen": "2026-10-03",
    "location": "New York, NY",
@@ -354460,7 +354647,7 @@
    "url": "https://www.linkedin.com/jobs/view/4461914269"
   },
   "zefr:6de734ac4685": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-10",
    "company": "Zefr",
    "first_seen": "2026-10-07",
    "location": "Marina del Rey, CA",
@@ -354607,7 +354794,7 @@
    "url": "https://www.linkedin.com/jobs/view/4470753267"
   },
   "zeta-global:90697307056a": {
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-12-10",
    "company": "Zeta Global",
    "first_seen": "2026-09-27",
    "location": "New York, United States",
@@ -354883,7 +355070,7 @@
    "url": "https://www.linkedin.com/jobs/view/4479696615"
   },
   "zip:2df202753a46": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Zip",
    "employer_checked": "2026-11-01",
    "employer_url": "https://jobs.ashbyhq.com/zip/0c1b3417-9ba4-4630-8590-f6b45c40310a",
@@ -355203,7 +355390,7 @@
    "url": "https://www.linkedin.com/jobs/view/4464387573"
   },
   "zoom:f6bb7dfd1c8f": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-10",
    "company": "Zoom",
    "first_seen": "2026-10-01",
    "location": "San Jose, CA",
@@ -355499,7 +355686,7 @@
    "url": "https://www.linkedin.com/jobs/view/4395538815"
   },
   "zscaler:492da88613a6": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-10",
    "company": "Zscaler",
    "first_seen": "2026-10-03",
    "location": "San Jose, CA",
@@ -356269,6 +356456,6 @@
    "last_ok": "2026-11-20"
   }
  },
- "updated": "2026-12-09T17:02:31Z",
+ "updated": "2026-12-10T18:29:23Z",
  "version": 1
 }
