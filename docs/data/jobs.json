@@ -99090,7 +99090,7 @@
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1001238-1"
   },
   "capital-one:e384ec807d3d": {
-   "checked_at": "2026-12-25",
+   "checked_at": "2027-01-02",
    "company": "Capital One",
    "employer_url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Security-Engineer-4--Palo-Alto-_R1002709-1",
    "first_seen": "2026-10-02",
@@ -135425,7 +135425,7 @@
    "url": "https://www.linkedin.com/jobs/view/4472646413"
   },
   "ema:b5abd89db4f8": {
-   "checked_at": "2026-12-23",
+   "checked_at": "2027-01-02",
    "company": "Ema",
    "first_seen": "2026-10-03",
    "location": "San Francisco Bay Area",
@@ -150423,7 +150423,7 @@
    "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895902003"
   },
   "freeform:f8d0b52583f4": {
-   "checked_at": "2026-12-24",
+   "checked_at": "2027-01-02",
    "company": "Freeform",
    "employer_url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895902003",
    "first_seen": "2026-10-19",
@@ -182973,7 +182973,7 @@
    "url": "https://www.linkedin.com/jobs/view/4458585684"
   },
   "ierus-technologies-inc:7211dccfb6fe": {
-   "checked_at": "2026-12-25",
+   "checked_at": "2027-01-02",
    "company": "IERUS Technologies Inc",
    "first_seen": "2026-11-03",
    "location": "Huntsville, AL, USA",
@@ -203190,7 +203190,7 @@
    "url": "https://www.linkedin.com/jobs/view/4487066912"
   },
   "kforce-inc:ebf64176724b": {
-   "checked_at": "2026-12-25",
+   "checked_at": "2027-01-02",
    "company": "Kforce Inc",
    "first_seen": "2026-09-27",
    "location": "West Palm Beach, FL",
@@ -234218,7 +234218,7 @@
    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Software-Engineering-Intern--Huntsville-AL_R10247486"
   },
   "northrop-grumman:296f1b8a75c0": {
-   "checked_at": "2026-12-24",
+   "checked_at": "2027-01-02",
    "company": "Northrop Grumman",
    "first_seen": "2026-10-01",
    "location": "Colorado Springs, CO",
@@ -239537,7 +239537,7 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894"
   },
   "nvidia:9468f265556b": {
-   "checked_at": "2026-12-25",
+   "checked_at": "2027-01-02",
    "company": "NVIDIA",
    "employer_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Intellectual-Property-Security-Engineer_JR2021915",
    "first_seen": "2026-10-27",
@@ -334487,7 +334487,7 @@
    "url": "https://www.linkedin.com/jobs/view/4453791036"
   },
   "twitch:7844c95f71f2": {
-   "checked_at": "2026-12-25",
+   "checked_at": "2027-01-02",
    "company": "Twitch",
    "employer_checked": "2026-11-05",
    "employer_url": "https://job-boards.greenhouse.io/twitch/jobs/8929545002",
@@ -358368,6 +358368,6 @@
    "last_ok": "2026-11-20"
   }
  },
- "updated": "2027-01-01T11:28:23Z",
+ "updated": "2027-01-02T10:11:21Z",
  "version": 1
 }
